@@ -1,0 +1,212 @@
+{
+  "ten_ngan": "Suy hô hấp cấp",
+  "tieu_de": "Suy hô hấp cấp 2026: sinh lý bệnh, oxy liệu pháp, oxy dòng cao qua cannula mũi, thông khí không xâm nhập và ca lâm sàng",
+  "chuyen_khoa": "hoisuc",
+  "nam": 2026,
+  "thu_tu": 16,
+  "an": false,
+  "nguon": "ATS 2026 · ERS 2022 · ERS/ATS 2017 · BTS/ICS 2016 · BTS 2017 · BTS 2018 · SRLF–SFMU 2024 · TSANZ 2015 · LUNG SAFE, ROX (Roca 2019), HACOR, Confalonieri, Austin 2010, DETO2X-AMI, ICU-ROX, LOCO2, HOT-ICU, PILOT, UK-ROX, FLORALI, HIGH, HiFlo-COVID, RECOVERY-RS, RENOVATE, Patel 2016, HENIVOT, HELMET-COVID, Plant 2000, Brochard 1995, 3CPO, HIGH-WEAN, Esteban 2004, PREOXI, FLORALI-2",
+  "tom_tat": "Loạt 6 bài về suy hô hấp cấp ở người lớn và các phương tiện hỗ trợ không xâm nhập. Đi từ sinh lý bệnh (năm cơ chế giảm oxy máu, shunt, tăng CO₂, tổn thương phổi do người bệnh tự gây), qua đánh giá và các công cụ dự báo thất bại (ROX, HACOR, Confalonieri), oxy như một loại thuốc với đích SpO₂ và dụng cụ, oxy dòng cao qua cannula mũi, CPAP – thông khí không xâm nhập – helmet có mô phỏng máy thở, đến cách chọn hỗ trợ theo từng bệnh cảnh và thời điểm đặt nội khí quản. Kèm ba ca lâm sàng minh hoạ: viêm phổi dùng HFNC, đợt cấp COPD dùng NIV, và suy hô hấp sau rút ống.",
+  "diem_chinh": [
+    "Đích SpO₂ 88–92% khi có nguy cơ tăng CO₂; oxy chuẩn độ giảm tử vong ở COPD từ 9% xuống 4% (Austin 2010)",
+    "Chỉ số ROX: dưới 2,85, 3,47 và 3,85 ở giờ 2, 6 và 12 dự báo thất bại HFNC với độ đặc hiệu 98–99%, nhưng độ nhạy thấp",
+    "HFNC giảm đặt nội khí quản so với oxy quy ước; lợi ích về tử vong chưa chắc chắn",
+    "Đợt cấp COPD có toan hô hấp là chỉ định có bằng chứng mạnh nhất của NIV (Cochrane: RR tử vong 0,54)",
+    "Giảm oxy máu mới xuất hiện: chưa có phương thức thắng chắc chắn giữa HFNC, CPAP và NIV; tránh trì hoãn đặt nội khí quản",
+    "Sau rút ống: NIV dự phòng xen HFNC giảm đặt lại ống ở người nguy cơ cao (HIGH-WEAN), nhưng NIV cứu vãn làm tăng tử vong (Esteban 2004)"
+  ],
+  "playlist": "",
+  "tai_lieu": [
+    {
+      "id": "suy-ho-hap-cap-chuyen-de",
+      "ten": "Chuyên đề tự học suy hô hấp cấp (Word/PDF)",
+      "loai": "bai"
+    }
+  ],
+  "phan": [
+    {
+      "ten": "Sinh lý bệnh: vì sao người bệnh thiếu oxy",
+      "youtube": "",
+      "phut": 12,
+      "tinh_huong": "Nữ 70 tuổi, COPD, cannula 4 lít, SpO₂ 96%, lơ mơ nhẹ – có yên tâm được không?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:43 Lộ trình loạt bài",
+        "01:08 Định nghĩa và ngưỡng khí máu",
+        "01:50 Bốn type suy hô hấp theo cơ chế",
+        "02:25 Thất bại hỗ trợ không xâm nhập: cái giá thật",
+        "03:06 Từ khí trời đến ty thể",
+        "03:45 Năm cơ chế giảm oxy máu",
+        "04:26 Iso-shunt: vì sao tăng oxy không cứu được shunt",
+        "05:09 Đường cong phân ly oxyhemoglobin",
+        "05:43 Tăng CO₂: cán cân giữa tải và bơm hô hấp",
+        "06:25 Sáu cơ chế tăng CO₂ do oxy",
+        "07:01 Tình huống 1: SpO₂ 96% có yên tâm được không?",
+        "07:47 Tổn thương phổi do người bệnh tự gây",
+        "08:48 Tương tác tim – phổi của áp lực dương",
+        "09:22 Nguyên nhân theo vị trí tổn thương",
+        "09:49 Tình huống 2: chọn đòn bẩy nào?",
+        "10:32 Sáu thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Đánh giá và dự báo thất bại",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "HFNC giờ 6: SpO₂ 92% với FiO₂ 0,9, nhịp thở 36 – ROX bao nhiêu và có ý nghĩa gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:35 Nhận diện người bệnh suy hô hấp",
+        "01:12 SpO₂: tiện lợi nhưng có sai số",
+        "01:48 Giảm oxy máu ẩn: SaO₂ < 88% khi SpO₂ 92–96%",
+        "02:17 Khí máu: lấy khi nào, lấy loại nào",
+        "02:50 P/F, S/F và giới hạn khi thở mask",
+        "03:21 Chỉ số ROX: một phép chia đơn giản",
+        "03:52 Ngưỡng ROX theo thời gian",
+        "04:30 Giới hạn của ROX",
+        "04:54 Tình huống 1: tính ROX",
+        "05:47 Thang điểm HACOR: theo dõi NIV trong giảm oxy máu",
+        "06:37 Bảng điểm HACOR",
+        "07:00 Thể tích khí lưu thông và áp lực thực quản",
+        "07:57 Biểu đồ nguy cơ thất bại NIV trong đợt cấp COPD",
+        "08:35 Đánh giá có hẹn giờ",
+        "09:21 Tình huống 2: COPD sau 2 giờ NIV",
+        "10:15 Sáu thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Oxy là thuốc: đích SpO₂ và dụng cụ",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nam 72 tuổi, COPD, mask không thở lại 15 lít, SpO₂ 99%, hơi lơ mơ, chưa có khí máu – xử trí oxy thế nào?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:33 Năm nguyên tắc kê đơn oxy",
+        "01:12 Đích SpO₂ trong các hướng dẫn",
+        "01:52 Ai có nguy cơ tăng CO₂, và làm gì trước khi có khí máu",
+        "02:31 Austin 2010: oxy chuẩn độ trước viện ở COPD",
+        "03:00 DETO2X-AMI: oxy khi không giảm oxy máu",
+        "03:23 Năm thử nghiệm đích oxy ở hồi sức",
+        "04:12 Mặt trái của oxy",
+        "04:42 Vì sao FiO₂ thực nhận không cố định",
+        "05:19 Các dụng cụ oxy: lưu lượng và FiO₂ ước tính",
+        "06:22 Nguyên lý mask Venturi",
+        "07:04 \"Thang máy nhanh\", không phải \"dốc trượt\"",
+        "07:34 Làm ấm, làm ẩm: khi nào cần",
+        "08:16 Tình huống: COPD ở phòng cấp cứu",
+        "09:09 Sáu thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Oxy dòng cao qua cannula mũi (HFNC)",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Viêm phổi, HFNC 60 lít FiO₂ 0,9, giờ 6 ROX ~2,8, còn tỉnh – tiếp tục hay đặt ống?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:48 Năm thành phần của hệ thống HFNC",
+        "01:20 Bốn cơ chế tác dụng",
+        "02:22 Giới hạn: HFNC không kiểm soát được gắng sức",
+        "02:46 FLORALI 2015: đặt nội khí quản ngày 28",
+        "03:38 Các thử nghiệm sau FLORALI",
+        "04:25 Phân tích gộp: giảm đặt nội khí quản, chưa chắc giảm tử vong",
+        "05:08 Khuyến cáo về HFNC của ba hội",
+        "06:12 Lưu đồ dùng HFNC",
+        "07:05 Theo dõi, nằm sấp và cai HFNC",
+        "07:58 Mặt trái lớn nhất: trì hoãn đặt nội khí quản",
+        "08:31 Tình huống: viêm phổi, ROX giờ 6 = 2,8",
+        "09:28 Sáu thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "CPAP, thông khí không xâm nhập và helmet",
+      "youtube": "",
+      "phut": 9,
+      "tinh_huong": "COPD, NIV IPAP 12/EPAP 5, sau 1 giờ pH 7,27, máy báo rò 60 L/phút – làm gì trước?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:28 Ba phương thức, ba dạng sóng áp lực",
+        "01:02 Cùng mức hỗ trợ, gắng sức tăng thì Vt tăng",
+        "01:40 Hai loại máy cho NIV",
+        "02:19 Giao diện quyết định phần lớn thành bại",
+        "02:50 Helmet: hai thử nghiệm đáng chú ý",
+        "03:42 Bắt đầu NIV: những bước then chốt",
+        "04:20 Cài đặt ban đầu theo bệnh cảnh",
+        "05:10 Khi NIV \"không chạy\": kiểm tra kỹ thuật trước",
+        "05:47 Chống chỉ định và biến chứng",
+        "06:30 NIV là một dịch vụ, không phải một máy",
+        "07:27 Tình huống: COPD sau 1 giờ NIV",
+        "08:23 Sáu thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Chọn hỗ trợ theo bệnh cảnh và thời điểm đặt nội khí quản",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Rút ống hôm qua, ngày 2 nhịp thở 34, SpO₂ 89% với FiO₂ 0,6 – NIV hay đặt lại ống?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:30 Chọn hỗ trợ hô hấp theo bệnh cảnh",
+        "01:15 Đợt cấp COPD: chỉ định mạnh nhất của NIV",
+        "02:06 Khi nào bắt đầu NIV, và vai trò của HFNC",
+        "03:06 Phù phổi cấp do tim: dễ thở nhanh, không phải cứu sống độc lập",
+        "03:39 Giảm oxy máu de novo: chưa có phương thức thắng chắc chắn",
+        "04:36 Suy giảm miễn dịch: bằng chứng thay đổi theo thời gian",
+        "05:28 Sau rút ống: dự phòng thì có lợi, cứu vãn thì có hại",
+        "06:21 Sau mổ, COVID-19 và tiền oxy hoá",
+        "07:22 Tiêu chí đặt nội khí quản (SRLF 2024)",
+        "08:09 Suy hô hấp tăng CO₂: khi nào thở máy xâm nhập",
+        "08:42 Sáu bước tại giường",
+        "09:23 Tình huống: sau rút ống ngày 2",
+        "10:22 Tám thông điệp của cả loạt bài"
+      ]
+    },
+    {
+      "ten": "Ca lâm sàng 1 – Viêm phổi và oxy dòng cao",
+      "youtube": "",
+      "phut": 6,
+      "tinh_huong": "Giờ thứ 2 trên HFNC: SpO₂ 94% với FiO₂ 0,7, nhịp thở 30 – ROX bao nhiêu và làm gì tiếp?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:27 Lúc tiếp nhận",
+        "00:51 Chọn hỗ trợ hô hấp",
+        "01:49 Giờ thứ 2",
+        "02:35 Giờ thứ 6",
+        "03:30 Đặt ống an toàn",
+        "04:25 Tóm tắt diễn tiến",
+        "04:49 Bài học từ ca 1"
+      ]
+    },
+    {
+      "ten": "Ca lâm sàng 2 – Đợt cấp COPD và NIV",
+      "youtube": "",
+      "phut": 5,
+      "tinh_huong": "Sau 1 giờ điều trị tối ưu: pH 7,27, PaCO₂ 9,0 kPa, nhịp thở 26 – có chỉ định NIV không?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:25 Lúc tiếp nhận",
+        "00:47 Chỉnh oxy",
+        "01:30 Sau 1 giờ điều trị tối ưu",
+        "02:19 Cài đặt ban đầu",
+        "03:02 Khí máu sau 1 giờ NIV",
+        "03:50 Tóm tắt diễn tiến",
+        "04:14 Bài học từ ca 2"
+      ]
+    },
+    {
+      "ten": "Ca lâm sàng 3 – Sau rút ống nguy cơ cao",
+      "youtube": "",
+      "phut": 4,
+      "tinh_huong": "Nam 72 tuổi, COPD, BMI 34, thở máy 8 ngày, vừa rút ống – hỗ trợ nào ngay sau rút ống?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:23 Trước khi rút ống",
+        "00:40 Hỗ trợ ngay sau rút ống",
+        "01:35 Ngày thứ hai sau rút ống",
+        "01:52 Suy hô hấp đã xuất hiện",
+        "02:42 Dự phòng và cứu vãn: hai câu hỏi khác nhau",
+        "03:18 Bài học từ ca 3"
+      ]
+    }
+  ]
+}
