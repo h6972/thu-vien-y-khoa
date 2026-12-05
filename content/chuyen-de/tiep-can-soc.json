@@ -1,0 +1,175 @@
+{
+  "ten_ngan": "Tiếp cận sốc",
+  "tieu_de": "Tiếp cận sốc 2026: định nghĩa mới, huyết động, dịch, thuốc vận mạch, sốc kháng trị và ca lâm sàng",
+  "chuyen_khoa": "hoisuc",
+  "nam": 2026,
+  "thu_tu": 17,
+  "an": false,
+  "nguon": "ESICM 2025 (sốc tuần hoàn và theo dõi huyết động) · ESICM 2024–2025 về dịch (3 phần) · Surviving Sepsis Campaign 2026 · SCCM/ESICM 2026 (sốc nhiễm khuẩn kháng trị) · SCAI 2026 · Vincent & De Backer 2013 · SOAP II, SEPSISPAM, 65 trial, CENSER, ANDROMEDA-SHOCK 1–2, ATHOS-3 · Textbook of Critical Care 8e · Oh's Intensive Care Manual 2026 · Guyton 15e",
+  "tom_tat": "Chuyên đề mở đầu seri Sốc, gồm 6 bài và 2 ca lâm sàng. Đi từ định nghĩa sốc theo ESICM 2025 (tụt huyết áp không còn bắt buộc) và sinh lý tuần hoàn (cung cấp – tiêu thụ oxy, lactate, thể tích tạo áp lực, hồi lưu tĩnh mạch), qua nhận diện và xếp thể sốc tại giường bằng ba cửa sổ tưới máu, thời gian đổ đầy mao mạch và siêu âm tim, theo dõi huyết động và đáp ứng dịch, chọn dịch và mục tiêu huyết áp, cơ chế và liều thuốc vận mạch (base hay tartrate, liều tương đương norepinephrine), đến định nghĩa sốc nhiễm khuẩn kháng trị SCCM/ESICM 2026 và các thuốc cứu vãn. Các chuyên đề sau của seri đi sâu vào từng thể sốc.",
+  "diem_chinh": [
+    "Sốc là giảm tưới máu mô: tụt huyết áp không bắt buộc, lactate thường trên 2 mmol/L (ESICM 2025)",
+    "Thời gian đổ đầy mao mạch đo chuẩn (lam kính, 10 giây, trên 3 giây là bất thường) là công cụ dẫn đường hồi sức; lactate để theo dõi, không để đuổi theo",
+    "Siêu âm tim là công cụ hình ảnh đầu tay để xếp thể sốc; sau giờ đầu, mỗi bolus dịch cần một phép thử đáp ứng như nâng chân thụ động",
+    "Tinh thể cân bằng là mặc định; 30 mL/kg là trần của giai đoạn mù; MAP 65 đủ cho đa số và không chờ đủ dịch mới dùng norepinephrine",
+    "Norepinephrine đầu tay, có thể truyền qua đường ngoại vi; ghi rõ dạng base hay tartrate vì liều có thể lệch gấp đôi",
+    "Sốc nhiễm khuẩn kháng trị (SCCM/ESICM 2026): liều tương đương norepinephrine khoảng 0,5 kèm giảm tưới máu và siêu âm đã loại trừ nguyên nhân khác; thuốc cứu vãn chưa chứng minh giảm tử vong"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Sốc là gì: định nghĩa mới và sinh lý tuần hoàn",
+      "youtube": "",
+      "phut": 9,
+      "tinh_huong": "Nữ 72 tuổi, HA 112/70 (nền 160/90), da nổi bông, CRT 5 giây, lactate 4,5 mmol/L – có đang sốc không?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:39 Lộ trình loạt bài",
+        "00:57 Định nghĩa sốc theo ESICM 2025",
+        "01:30 Vì sao tụt huyết áp không còn bắt buộc",
+        "02:01 Sốc trong khoa hồi sức",
+        "02:27 Cung cấp và tiêu thụ oxy",
+        "03:15 Lactate: chỉ dấu có giá trị, không phải đo thiếu oxy thuần tuý",
+        "03:49 Thể tích tạo áp lực và hồi lưu tĩnh mạch",
+        "04:42 Cùng một bolus, đáp ứng rất khác nhau",
+        "05:10 Vòng xoắn của sốc tiến triển",
+        "05:46 Bốn kiểu mất đồng bộ đại – vi tuần hoàn",
+        "06:26 Bốn thể sốc và kiểu huyết động",
+        "06:59 Tình huống: người bệnh này có sốc không?",
+        "07:49 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Nhận diện sốc và xếp thể sốc tại giường",
+      "youtube": "",
+      "phut": 9,
+      "tinh_huong": "Khó thở đột ngột sau mổ khớp háng, thất phải giãn, tĩnh mạch chủ dưới không xẹp – thể sốc nào?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:36 Ba cửa sổ tưới máu",
+        "01:06 Dấu hiệu nào thật sự chỉ báo sốc?",
+        "01:49 Đo thời gian đổ đầy mao mạch đúng cách",
+        "02:16 Lactate: dùng để theo dõi, không để đuổi theo",
+        "02:57 CRT hay lactate để dẫn đường hồi sức?",
+        "03:53 Đọc ScvO₂ và Pv-aCO₂ theo cặp",
+        "04:48 Siêu âm tim: công cụ hình ảnh đầu tay",
+        "05:29 Phác đồ RUSH: bơm – bể chứa – ống dẫn",
+        "06:03 LVOT VTI và nâng chân: khung xếp thể sốc",
+        "06:45 Phân độ SCAI 2026: tách bất ổn huyết động khỏi giảm tưới máu",
+        "07:23 Tình huống: siêu âm nói gì?",
+        "08:14 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Theo dõi huyết động và đáp ứng dịch",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Sốc nhiễm khuẩn, ARDS, đang tự thở trên máy, rung nhĩ – chọn phép thử đáp ứng dịch nào?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:35 Vì sao phải hỏi trước mỗi lần truyền",
+        "01:19 Các phép thử đáp ứng dịch: ESICM 2025 nói gì",
+        "01:53 Làm nâng chân thụ động đúng cách",
+        "02:36 Độ chính xác chẩn đoán: diện tích dưới đường cong",
+        "03:13 Thử dịch và đánh giá một bolus",
+        "03:56 CVP: đo nhưng không đặt đích",
+        "04:38 Dịch cũng có liều độc",
+        "05:23 Khi nào và bằng gì đo cung lượng tim",
+        "06:04 Tình huống: chọn phép thử nào?",
+        "06:53 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Dịch và mục tiêu huyết áp",
+      "youtube": "",
+      "phut": 7,
+      "tinh_huong": "Gãy xương chậu, HA 76/44, đang chờ nút mạch – dịch gì và đích huyết áp nào trước khi cầm máu?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:30 Bốn giai đoạn của dịch: ROSE",
+        "01:07 Chọn loại dịch: ESICM 2024, phần 1",
+        "01:37 Bao nhiêu dịch: ESICM 2025, phần 2",
+        "02:14 Dịch theo từng thể sốc",
+        "02:46 Rút dịch: ESICM 2025, phần 3",
+        "03:21 Mục tiêu huyết áp theo thể sốc",
+        "04:05 MAP cao hơn có tốt hơn không?",
+        "05:00 Có nên chờ “đủ dịch” rồi mới dùng vận mạch?",
+        "05:49 Tình huống: dịch gì, đích nào?",
+        "06:36 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Thuốc vận mạch và tăng co bóp",
+      "youtube": "",
+      "phut": 9,
+      "tinh_huong": "Norepinephrine 60 µg/mL chạy 28 mL/giờ cho người 70 kg, kèm vasopressin 0,03 U/phút – liều tương đương norepinephrine là bao nhiêu?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:33 Thụ thể và đường truyền tín hiệu",
+        "01:18 Tác dụng chính của từng thuốc",
+        "01:59 SOAP II: vì sao dopamine rời vị trí đầu tay",
+        "02:29 Hai mươi năm thử nghiệm thuốc vận mạch",
+        "03:18 Bậc thang thuốc vận mạch theo SSC 2026",
+        "04:08 Liều trong các nguồn",
+        "04:55 Cùng một con số, có thể lệch gấp đôi",
+        "05:31 Liều tương đương norepinephrine (NEE)",
+        "06:13 Truyền norepinephrine qua đường ngoại vi",
+        "07:08 Pha và quy đổi: công thức một dòng",
+        "07:48 Tình huống: tính liều tương đương",
+        "08:36 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Sốc kháng trị và thuốc cứu vãn",
+      "youtube": "",
+      "phut": 9,
+      "tinh_huong": "Norepinephrine 0,6 µg/kg/phút cộng vasopressin, bụng căng, thiểu niệu mới – bước tiếp theo là gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:36 Tiêu chí sốc nhiễm khuẩn kháng trị: SCCM/ESICM 2026",
+        "01:33 Kháng trị: tìm nguyên nhân trước khi thêm thuốc",
+        "02:32 Vasopressin trong sốc kháng trị",
+        "03:16 Angiotensin II: ATHOS-3",
+        "03:46 Xanh methylen: huyết động tốt hơn, sống còn chưa",
+        "04:39 Trước khi dùng xanh methylen: bốn câu hỏi",
+        "05:25 Hydroxocobalamin: bằng chứng còn rất mỏng",
+        "06:06 Những câu hỏi còn mở",
+        "06:42 Tình huống: kháng trị – làm gì trước?",
+        "07:38 Bảy thông điệp của cả loạt bài"
+      ]
+    },
+    {
+      "ten": "Ca lâm sàng 1: sốc chưa rõ thể",
+      "youtube": "",
+      "phut": 5,
+      "tinh_huong": "Sốt, lơ mơ, huyết áp tụt – bốn điểm quyết định: có phải sốc, siêu âm xếp thể, có truyền thêm dịch, MAP đạt mà tưới máu chưa đạt.",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:25 Lúc tiếp nhận",
+        "00:47 Có phải sốc? Làm gì ngay?",
+        "01:29 Siêu âm: sốc gì?",
+        "02:14 Truyền thêm dịch?",
+        "02:57 MAP đạt, tưới máu chưa",
+        "03:47 Tóm tắt diễn tiến",
+        "04:12 Bài học từ ca 1"
+      ]
+    },
+    {
+      "ten": "Ca lâm sàng 2: sốc nhiễm khuẩn kháng trị",
+      "youtube": "",
+      "phut": 5,
+      "tinh_huong": "Ngày 2 sau mổ, norepinephrine tăng dần, áp lực ổ bụng 22 mmHg – đã kháng trị chưa, hay đang bỏ sót nguyên nhân?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:26 Ngày thứ hai sau mổ",
+        "00:51 Có phải sốc kháng trị?",
+        "01:37 Siêu âm và nguyên nhân bị bỏ sót",
+        "02:11 Áp lực ổ bụng 22 mmHg",
+        "02:48 Nếu vẫn kháng trị: xanh methylen?",
+        "03:33 Tóm tắt diễn tiến",
+        "03:56 Bài học từ ca 2"
+      ]
+    }
+  ]
+}
