@@ -1,0 +1,103 @@
+{
+  "ten_ngan": "Sốc giảm thể tích",
+  "tieu_de": "Sốc giảm thể tích 2026: ATLS 11, hạ huyết áp cho phép, truyền máu khối lượng lớn, acid tranexamic, băng huyết sau sinh và sốc bỏng",
+  "chuyen_khoa": "hoisuc",
+  "nam": 2026,
+  "thu_tu": 18,
+  "an": false,
+  "nguon": "Hướng dẫn châu Âu về chảy máu nặng và rối loạn đông máu sau chấn thương, bản 6 (2023) · ATLS 11 (2025) · ESICM về dịch truyền 2024–2025 và truyền máu 2021 · BSH 2022 · EAST 2017 · ESAIC 2022 · WHO/FIGO/ICM 2025 (băng huyết sau sinh) · ESGE, ACG 2021 · ABA 2024 (sốc bỏng) · CRASH-2, PROPPR, PAMPer, SWiFT, TOWAR, PATCH-Trauma, HALT-IT, WOMAN, CRYOSTAT-2, PROCOAG, ITACTIC, UK-REBOA, CRISTAL · Cannon NEJM 2018 · Marino 5e · Guyton 15e",
+  "tom_tat": "Chuyên đề thứ tư của seri Sốc, gồm 4 bài. Đi từ bốn phân nhóm sốc giảm thể tích, vì sao cung lượng tim giảm trước huyết áp, tam giác chết và rối loạn đông máu do chấn thương, tới thay đổi lớn của ATLS bản 11 (bỏ phân độ Class I–IV theo phần trăm máu mất) cùng các thang thay thế (chỉ số sốc, kiềm thiếu, điểm ABC). Phần điều trị trình bày thứ tự xABCDE, hạ huyết áp cho phép, chọn dịch, thuốc vận mạch, tỉ lệ chế phẩm và quy trình truyền máu khối lượng lớn, máu toàn phần trước viện (SWiFT, TOWAR 2026), acid tranexamic theo thời điểm và bệnh cảnh, fibrinogen, canxi, đảo ngược thuốc chống đông; rồi các bệnh cảnh ngoài chấn thương (xuất huyết tiêu hoá, băng huyết sau sinh theo WHO 2025, chu phẫu), sốc giảm thể tích không mất máu, sốc bỏng theo ABA 2024 và trình tự giờ đầu.",
+  "diem_chinh": [
+    "Huyết áp là dấu hiệu muộn: cung lượng tim giảm trước, huyết áp tâm thu có thể giữ tới khi mất khoảng 30% thể tích máu",
+    "ATLS bản 11 bỏ Class I–IV theo phần trăm máu mất; dùng chỉ số sốc, kiềm thiếu và đáp ứng với hồi sức; điểm ABC từ 2 để kích hoạt truyền máu khối lượng lớn",
+    "Trước khi cầm máu: huyết áp tâm thu 80–90 mmHg (châu Âu) hoặc 90 (ATLS); chấn thương sọ não giữ huyết áp trung bình từ 80; máu trước dịch, tránh Ringer lactate khi chấn thương đầu nặng",
+    "Huyết tương/hồng cầu ít nhất 1:2 hoặc chiến lược fibrinogen, rồi truyền theo đích; máu toàn phần trước viện chưa cho thấy lợi ích (SWiFT, TOWAR 2026)",
+    "Acid tranexamic 1 g trong 10 phút rồi 1 g trong 8 giờ, chỉ trong 3 giờ đầu; không dùng cho xuất huyết tiêu hoá (HALT-IT)",
+    "Fibrinogen ≤ 1,5 g/L bù 3–4 g; canxi ion 1,1–1,3 mmol/L bằng calci clorid; băng huyết sau sinh hành động từ 300 mL kèm dấu huyết động (WHO 2025); sốc bỏng khởi đầu 2 mL/kg/% diện tích (ABA 2024)"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Sinh lý bệnh, nhận diện và phân độ",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nam 28 tuổi ngã xe, HA 104/86, mạch 124, Hb 13,8 g/dL, kiềm thiếu −7 – đã sốc chưa?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:42 Vì sao sốc mất máu là cuộc đua với thời gian",
+        "01:16 Bốn phân nhóm sốc giảm thể tích",
+        "01:54 Cung lượng tim giảm trước huyết áp",
+        "02:30 Hai pha thần kinh của sốc mất máu",
+        "03:10 Vòng xoắn tam giác chết",
+        "03:52 Rối loạn đông máu do chấn thương: sớm và muộn",
+        "04:34 Từ Class I–IV tới dải mức độ của ATLS bản 11",
+        "05:24 Guly 2011: sinh hiệu không đi theo bảng ATLS",
+        "06:09 Phân độ theo kiềm thiếu và theo chỉ số sốc",
+        "07:04 Điểm ABC: khi nào kích hoạt truyền máu khối lượng lớn",
+        "07:47 Tình huống: huyết áp còn 104",
+        "08:38 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Hồi sức ban đầu: cầm máu, đích huyết áp, dịch và vận mạch",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Glasgow 7, HA 78/50, FAST dương tính, đang truyền Ringer lactate – đích huyết áp và loại dịch nào?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:34 Từ bù dịch nhanh tới hồi sức kiểm soát tổn thương",
+        "01:18 Giờ đầu: cầm máu trước, đường thở sau",
+        "02:10 Hạ huyết áp cho phép: bằng chứng",
+        "03:16 Đích huyết áp trước khi cầm máu",
+        "04:15 Khi nào không dùng hạ huyết áp cho phép",
+        "04:53 Chọn loại dịch trong sốc giảm thể tích",
+        "05:43 CRISTAL: dịch keo so với tinh thể trong sốc giảm thể tích",
+        "06:28 Máu trước dịch: dịch tinh thể chỉ là cầu nối",
+        "07:07 Thuốc vận mạch trong sốc mất máu",
+        "07:57 Tình huống: đích huyết áp nào?",
+        "08:48 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Máu, chế phẩm và điều trị rối loạn đông máu",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Đang mổ kiểm soát tổn thương: fibrinogen 1,2 g/L, tiểu cầu 45, canxi ion 0,92, chấn thương đã 4 giờ – bù gì, bao nhiêu?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:36 Hồng cầu và tổ chức truyền máu khối lượng lớn",
+        "01:23 PROPPR: tỉ lệ 1:1:1 so với 1:1:2",
+        "02:18 Tỉ lệ chế phẩm theo các hội",
+        "03:07 Máu và huyết tương trước viện: 5 thử nghiệm",
+        "04:14 CRASH-2: thời điểm quyết định lợi hay hại",
+        "04:52 Acid tranexamic: ở đâu có lợi, ở đâu không",
+        "05:48 Hồi sức theo đích: đọc xét nghiệm đàn hồi nhớt",
+        "06:36 Fibrinogen, phức hợp prothrombin, tiểu cầu",
+        "07:43 Canxi: calci clorid, và đừng nhầm lọ",
+        "08:42 Đảo ngược thuốc chống đông ở người đang chảy máu",
+        "09:39 Tình huống: bù gì, bao nhiêu?",
+        "10:32 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Ngoài chấn thương, sốc bỏng và áp dụng tại giường",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nữ 78 tuổi tiêu chảy 3 ngày, HA 82/50, Hb 15,6, tĩnh mạch chủ dưới xẹp – truyền máu, albumin hay gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:36 Kiểm soát nguồn chảy máu: người hồi sức cần biết",
+        "01:32 Xuất huyết tiêu hoá trên không do giãn tĩnh mạch",
+        "02:28 Băng huyết sau sinh: ngưỡng mới của WHO 2025",
+        "03:33 Fibrinogen trong sản khoa và chảy máu chu phẫu",
+        "04:25 Sốc bỏng theo ABA 2024",
+        "05:25 Mất máu hay mất huyết tương: hai cách bù khác nhau",
+        "06:06 Giờ đầu sốc mất máu do chấn thương: 10 bước",
+        "07:10 Những thực hành đã bị thay thế",
+        "07:45 Tình huống: sốc ở người tiêu chảy",
+        "08:38 Tổng kết loạt bài Sốc giảm thể tích"
+      ]
+    }
+  ]
+}
