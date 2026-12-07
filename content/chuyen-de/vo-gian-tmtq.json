@@ -1,0 +1,125 @@
+{
+  "ten_ngan": "Vỡ giãn tĩnh mạch thực quản",
+  "tieu_de": "Xuất huyết do vỡ giãn tĩnh mạch thực quản: hồi sức giờ đầu, nội soi, TIPS sớm và dự phòng sau đợt cấp",
+  "chuyen_khoa": "tieu",
+  "nam": 2026,
+  "thu_tu": 18,
+  "an": false,
+  "nguon": "Baveno VIII. J Hepatol 2026 · Baveno VII. J Hepatol 2022 · Kaplan DE, et al. AASLD 2024 · Lesmana CRA, et al. APASL 2025 · Gralnek IM, et al. ESGE 2022 · Bureau C, et al. EASL TIPS 2025 · Dunne PDJ, et al. BSG 2026 · O'Leary JG, et al. AGA 2019 · Villanueva C, et al. NEJM 2013 · HALT-IT. Lancet 2020 · García-Pagán JC, et al. NEJM 2010 · Nicoară-Farcău O, et al. Hepatology 2024 · GAVAPROSEC 2025 · Escorsell À, et al. Hepatology 2016 · Garcia-Tsao G, Bosch J. NEJM 2010 · Oh's Intensive Care Manual 2026 · Hall, Schmidt and Wood's 5e · Textbook of Critical Care 8e",
+  "tom_tat": "Loạt 5 bài về xuất huyết do vỡ giãn tĩnh mạch thực quản ở người xơ gan, bám theo Baveno VIII và các hướng dẫn AASLD, APASL, ESGE, EASL. Đi từ cơ chế tăng áp cửa và vì sao truyền máu tự do có hại, qua giờ đầu (phân tầng, đường thở, truyền máu hạn chế, thuốc vận mạch tạng, kháng sinh), nội soi và giãn tĩnh mạch dạ dày, TIPS sớm và chảy máu kháng trị, đến dự phòng sau đợt cấp, checklist giờ đầu, y lệnh mẫu và mười sai lầm thường gặp.",
+  "diem_chinh": [
+    "Tử vong 6 tuần mỗi đợt 15–20%: gần 0% ở Child A, khoảng 30% ở Child C",
+    "Truyền máu hạn chế, Hb đích 7–8 g/dL (Villanueva 2013: HR tử vong 0,55); không truyền huyết tương theo INR, không dùng tranexamic acid (HALT-IT)",
+    "Thuốc vận mạch tạng cho trước nội soi: terlipressin 2 mg mỗi 4–6 giờ, somatostatin hoặc octreotide trong 2–5 ngày",
+    "Kháng sinh dự phòng cho mọi người lúc nhập viện: ceftriaxone 1 g/24 giờ",
+    "Nội soi trong 12 giờ sau hồi sức, thắt vòng là điều trị đầu tay; GOV2/IGV1 dùng keo hoặc siêu âm nội soi",
+    "TIPS sớm trong 72 giờ (lý tưởng < 24 giờ) khi Child C 10–13, Child B > 7 kèm chảy máu hoạt động, hoặc HVPG ≥ 20 mmHg",
+    "Chảy máu kháng trị: stent thực quản ưu tiên hơn bóng chèn làm cầu nối tới TIPS cứu vãn",
+    "Sau đợt cấp: carvedilol ưu tiên hơn chẹn bê-ta cổ điển, kết hợp thắt vòng mỗi 2–4 tuần"
+  ],
+  "playlist": "",
+  "tai_lieu": [
+    {
+      "id": "vo-gian-tmtq-tai-lieu",
+      "ten": "Tài liệu tham khảo và tóm tắt vỡ giãn tĩnh mạch thực quản",
+      "loai": "bai"
+    }
+  ],
+  "phan": [
+    {
+      "ten": "Tăng áp cửa và vì sao búi giãn vỡ",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Xơ gan nôn máu, INR 2,1, sắp nội soi: có truyền huyết tương không?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:43 Diễn tiến tự nhiên của giãn tĩnh mạch",
+        "01:25 Tăng áp cửa: sức cản tăng và dòng vào tăng",
+        "02:10 Chênh áp tĩnh mạch gan: các mốc phải nhớ",
+        "02:54 Vì sao búi giãn vỡ",
+        "03:31 Chảy máu ở người xơ gan: một vòng xoắn",
+        "04:20 Truyền máu tự do làm tăng áp lực cửa",
+        "04:53 Đông máu \"tái cân bằng\" ở xơ gan",
+        "05:42 Từ cơ chế đến đích điều trị",
+        "06:13 Tình huống: INR 2,1 trước nội soi",
+        "07:05 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Giờ đầu: phân tầng, hồi sức, truyền máu và thuốc",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Hb 7,4 sau 2 đơn vị hồng cầu, huyết động ổn: có truyền tiếp không?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:34 Thực hành đã thay đổi thế nào",
+        "01:12 Định nghĩa theo Baveno VIII",
+        "01:54 Nhận diện và xét nghiệm lúc nhập viện",
+        "02:40 Phân tầng nguy cơ: Child-Pugh, MELD và ACLF",
+        "03:25 Đường thở và hồi sức huyết động",
+        "04:13 Villanueva 2013: truyền máu hạn chế",
+        "05:09 Những biện pháp KHÔNG làm",
+        "06:02 Thuốc vận mạch tạng: cho càng sớm càng tốt",
+        "06:58 Seo 2014: ba thuốc hiệu quả tương đương",
+        "07:40 Kháng sinh dự phòng: cho mọi người lúc nhập viện",
+        "08:30 Tình huống: Hb 7,4 sau đơn vị máu thứ hai",
+        "09:22 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Nội soi và giãn tĩnh mạch dạ dày",
+      "youtube": "",
+      "phut": 7,
+      "tinh_huong": "Búi giãn lớn ở phình vị đang rỉ máu (GOV2): thắt vòng được không?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:32 Nội soi trong 12 giờ, sau hồi sức",
+        "01:33 Thắt vòng là điều trị nội soi đầu tay",
+        "02:11 Giãn tĩnh mạch dạ dày: phân loại Sarin",
+        "02:42 Giãn tĩnh mạch phình vị: hai pha điều trị",
+        "03:25 GAVAPROSEC: TIPS sớm cho giãn tĩnh mạch phình vị",
+        "03:59 Không phải chảy máu nào ở xơ gan cũng do giãn tĩnh mạch",
+        "04:42 Thuốc ức chế bơm proton: ngừng khi đã rõ nguồn",
+        "05:10 Tình huống: chảy máu từ phình vị",
+        "05:55 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "TIPS sớm và chảy máu kháng trị",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Child B 9, búi đang phụt máu, đã thắt vòng thành công: bước tiếp theo là gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:36 TIPS giải áp hệ cửa thế nào",
+        "01:04 Ba tiêu chí TIPS sớm theo Baveno VIII",
+        "01:49 García-Pagán 2010: thử nghiệm mở đường",
+        "02:29 Phân tích gộp dữ liệu từng người bệnh 2024",
+        "03:13 Chống chỉ định: Baveno VII so với Baveno VIII",
+        "03:49 Không phải ai cũng đồng ý: Hội tiêu hoá Anh 2026",
+        "04:29 Chảy máu không cầm: cầu nối rồi TIPS cứu vãn",
+        "05:14 Escorsell 2016: stent so với bóng chèn",
+        "05:54 Tình huống: Child B 9, chảy máu hoạt động",
+        "06:39 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Sau đợt cấp, sáu tuần đầu và áp dụng tại giường",
+      "youtube": "",
+      "phut": 7,
+      "tinh_huong": "Chảy máu lại ngày 2 sau thắt, bệnh viện không có TIPS, không có stent: làm gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:29 Lưu đồ xử trí một trang",
+        "01:14 Phòng biến chứng trong đợt cấp",
+        "02:07 Dự phòng thứ phát: chẹn bê-ta + thắt vòng",
+        "02:58 Checklist giờ đầu",
+        "03:41 Y lệnh mẫu ngày đầu (người lớn)",
+        "04:30 Mười sai lầm thường gặp (1–5)",
+        "04:51 Mười sai lầm thường gặp (6–10)",
+        "05:13 Tình huống: kháng trị ở tuyến không có TIPS",
+        "06:00 Tổng kết toàn loạt"
+      ]
+    }
+  ]
+}
