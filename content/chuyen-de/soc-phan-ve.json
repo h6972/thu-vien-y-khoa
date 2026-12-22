@@ -1,0 +1,104 @@
+{
+  "ten_ngan": "Sốc phản vệ",
+  "tieu_de": "Sốc phản vệ 2026: định nghĩa GA²LEN 2024, adrenaline tiêm bắp và truyền liều thấp, phản vệ kháng trị, chu phẫu, phản ứng hai pha và đối chiếu Thông tư 51",
+  "chuyen_khoa": "hoisuc",
+  "nam": 2026,
+  "thu_tu": 21,
+  "an": false,
+  "nguon": "GA²LEN 2024 · WAO 2020 và Sách trắng WAO 2026 · Resuscitation Council UK 2021 và RCUK chu phẫu 2024 · ERC 2025 · AAAAI/ACAAI 2023 · JTFPP 2020 (phản ứng hai pha) · EAACI 2021 · NAP6 (RCoA 2018) · ISPAR 2019 · Thông tư 51/2017/TT-BYT · Pumphrey 2000 · Brown 2004 · Francuzik 2019 · Lee 2015 · Valent 2012 · Cochrane (Choo, Sheikh) · Golden 2023 · Garvey 2019",
+  "tom_tat": "Chuyên đề thứ sáu của seri Sốc, gồm 4 bài. Phần đầu trình bày dịch tễ, định nghĩa GA²LEN 2024 (thể đe doạ tính mạng có thể không có da – niêm), ba con đường giải phóng chất trung gian và vì sao sốc phản vệ là sốc hỗn hợp giảm thể tích và phân bố, cùng các bẫy chẩn đoán khi không có ban da. Phần xử trí đi theo giờ đầu: adrenaline tiêm bắp, tư thế, dịch tinh thể, truyền adrenaline liều thấp kèm bảng tốc độ bơm theo cân nặng; rồi phản vệ kháng trị, phản vệ chu phẫu theo NAP6 và RCUK 2024, ngừng tim do phản vệ. Phần cuối nói về vai trò thật của corticoid và kháng histamin, phản ứng hai pha, thời gian theo dõi, tryptase và đối chiếu Thông tư 51/2017 với hướng dẫn quốc tế hiện hành.",
+  "diem_chinh": [
+    "Không có ban da vẫn có thể là phản vệ: da vắng ở 10–20% ca, chỉ 56,4% ở phản vệ chu phẫu (NAP6); không cần đủ tiêu chuẩn chẩn đoán mới tiêm adrenaline",
+    "Adrenaline 0,5 mg tiêm bắp mặt trước ngoài đùi, nhắc lại sau 5 phút nếu không cải thiện; Thông tư 51 ghi 0,5–1 mg, nhắc mỗi 3–5 phút",
+    "Cho nằm, không đứng hay ngồi dậy; dịch tinh thể 500–1.000 mL nhanh, có thể cần 3–5 lít",
+    "Hai liều tiêm bắp không đỡ: truyền adrenaline liều thấp (RCUK: 1 mg trong 100 mL, khởi đầu 0,5–1 mL/kg/giờ), không bolus tĩnh mạch ngoài ngừng tim",
+    "Chu phẫu: adrenaline tĩnh mạch 50 µg cùng dịch là hàng đầu; huyết áp tâm thu dưới 50 mmHg thì ép tim; dùng chẹn beta không đáp ứng thì glucagon 1 mg tĩnh mạch",
+    "Corticoid và kháng histamin không cứu sốc và không phòng phản ứng hai pha (4,6%, trung vị 11 giờ); theo dõi phân tầng 2 / ≥ 6 / ≥ 12 giờ (RCUK), Thông tư 51 yêu cầu ít nhất 24 giờ"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Cơ chế và nhận diện khi không có ban da",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nam 68 tuổi dùng bisoprolol, 4 phút sau truyền ceftriaxone: khó thở, khò khè, HA 70/40, mạch 62, không mề đay – nhận định nào đúng?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:38 Phản vệ hiếm, nhưng thuốc là tác nhân gây chết nhiều nhất",
+        "01:14 Từ Ring–Messmer tới GA²LEN 2024",
+        "02:05 Định nghĩa GA²LEN 2024",
+        "02:46 Ba con đường dẫn tới phóng thích chất trung gian",
+        "03:34 Sốc phân bố cộng giảm thể tích",
+        "04:19 Thời gian trung vị tới ngừng tim",
+        "04:54 Không cho người bệnh đứng hay ngồi dậy",
+        "05:21 Ba bộ tiêu chuẩn: NIAID 2006 – WAO 2020 – GA²LEN 2024",
+        "06:02 Không cần đủ tiêu chuẩn mới tiêm adrenaline",
+        "06:37 Chẩn đoán phân biệt hay gặp",
+        "07:16 Bốn bẫy chẩn đoán",
+        "07:56 Bốn thang phân độ",
+        "08:39 Tình huống: không có ban da",
+        "09:30 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Giờ đầu: adrenaline, tư thế, dịch, truyền adrenaline",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Nam 68 tuổi, 75 kg, đã 2 liều adrenaline tiêm bắp và 2 lít dịch, phút thứ 10 vẫn tụt huyết áp, thiếu oxy, còn ran rít – bước tiếp theo?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:31 Lưu đồ ban đầu",
+        "01:15 Adrenaline tác động ở đâu",
+        "01:44 Adrenaline tiêm bắp: cách làm",
+        "02:22 Bút tiêm, hộp phản vệ và adrenaline xịt mũi",
+        "02:58 Dịch: sớm, nhiều, tinh thể",
+        "03:33 Bolus tĩnh mạch so với tiêm bắp",
+        "04:10 Truyền adrenaline liều thấp (RCUK 2021)",
+        "05:03 Tốc độ bơm theo cân nặng (mL/giờ)",
+        "05:52 Truyền liều thấp: nghiên cứu Brown 2004",
+        "06:20 Tình huống: phút thứ 10",
+        "07:15 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Phản vệ kháng trị, chu phẫu và ngừng tim",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Khởi mê mổ nội soi túi mật, áp lực đường thở tăng, không ban da; đã adrenaline 50 µg tĩnh mạch và 1.000 mL dịch mà huyết áp tâm thu 45 mmHg – làm gì tiếp?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:28 Phản vệ kháng trị: chưa có định nghĩa thống nhất",
+        "00:59 Kháng trị: hiếm nhưng chết nhiều",
+        "01:32 Lưu đồ phản vệ kháng trị",
+        "02:19 Khi adrenaline và dịch chưa đủ",
+        "03:05 Phản vệ chu phẫu khác ở đâu",
+        "03:54 Phản vệ chu phẫu: adrenaline TM là hàng đầu",
+        "04:45 Bolus adrenaline TM theo độ Ring–Messmer (ISPAR)",
+        "05:25 Ngừng tim do phản vệ",
+        "06:05 Tình huống: sau khởi mê",
+        "07:05 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Thuốc hỗ trợ, hai pha, theo dõi và Thông tư 51",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Nữ 35 tuổi phản vệ sau ăn tôm, cần 2 liều tiêm bắp, hết triệu chứng sau 30 phút, không hen – theo dõi tối thiểu bao lâu?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:28 Những gì đã thay đổi",
+        "01:04 Corticoid và kháng histamin không phải thuốc cấp cứu",
+        "01:49 Phản ứng hai pha",
+        "02:29 Ai dễ bị phản ứng hai pha",
+        "03:00 Theo dõi bao lâu",
+        "03:46 Tryptase: lấy khi nào, đọc thế nào",
+        "04:34 Thông tư 51/2017 và hướng dẫn quốc tế",
+        "05:29 Giống nhiều hơn khác",
+        "06:13 Trước khi rời hồi sức",
+        "06:45 Tình huống: ra viện lúc nào?",
+        "07:25 Tám thông điệp của loạt bài"
+      ]
+    }
+  ]
+}
