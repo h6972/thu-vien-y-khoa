@@ -1,0 +1,101 @@
+{
+  "ten_ngan": "Sốc chấn thương",
+  "tieu_de": "Sốc chấn thương 2026: rối loạn đông máu, 60 phút đầu theo ACS TQIP 2026, khung chậu, REBOA, mở ngực cấp cứu, não và tuỷ",
+  "chuyen_khoa": "hoisuc",
+  "nam": 2026,
+  "thu_tu": 20,
+  "an": false,
+  "nguon": "ACS TQIP Best Practices Guidelines: Transfusion in Trauma (2026) · ATLS 11 (2025) · Hướng dẫn châu Âu về chảy máu nặng và rối loạn đông máu sau chấn thương (2023) · ESTES 2025 · WSES khung chậu 2017, WSES-TBI 2019, WSES/EANS 2024 · AO Spine 2024 · Brain Trauma Foundation bản 4 · ERC 2025 · EAST REBOA 2025, EAST mở ngực cấp cứu 2015 · PROMMTT · Brohi 2003 · Ditzel 2020 · Vasudeva 2021 · Ferrada 2025 · Spaite 2017 · Ibrahim 2026 · Seamon 2015",
+  "tom_tat": "Chuyên đề thứ tám của seri Sốc, gồm 4 bài và 8 video ngắn. Bài đầu giải thích vì sao người chấn thương chết sớm: sốc chấn thương là một cụm gồm mất máu, tắc nghẽn, tim và thần kinh; 60% tử vong do xuất huyết xảy ra trong 3 giờ; rối loạn đông máu có ngay lúc nhập viện; kim cương chết người với hạ calci trước truyền máu; vì sao đặt ống sớm có thể gây ngừng tim. Bài hai trình bày 60 phút đầu theo hướng dẫn truyền máu chấn thương ACS TQIP 2026: cầm máu ngoài, kích hoạt truyền máu khối lượng lớn, đích huyết áp theo kiểu tổn thương, máu toàn phần, RhD, acid tranexamic và calci. Bài ba đi vào phẫu thuật kiểm soát tổn thương, gãy khung chậu WSES độ IV, REBOA, mở ngực cấp cứu và ngừng tim do chấn thương theo ERC 2025. Bài cuối bàn chấn thương sọ não và tuỷ kèm sốc, vận mạch trong sốc thần kinh, người cao tuổi, trẻ em, thai phụ, hoá giải chống đông và checklist 60 phút đầu.",
+  "diem_chinh": [
+    "PROMMTT: 60% tử vong do xuất huyết xảy ra trong 3 giờ đầu; khoảng một phần tư người chấn thương nặng đã rối loạn đông máu lúc vào cấp cứu, tử vong 46,0% so với 10,9%",
+    "Khoảng 55–56% đã hạ calci trước khi truyền máu; ưu tiên tuần hoàn trước đường thở, đặt ống sau khi đã truyền máu và giảm liều thuốc khởi mê",
+    "Đích huyết áp theo kiểu tổn thương: tâm thu 90 khi chảy máu đơn thuần, 110 khi có chấn thương sọ não nặng, MAP trên 85 khi tổn thương tuỷ; trẻ em không hạ huyết áp cho phép",
+    "ACS TQIP 2026: ngừng dịch tinh thể khi bắt đầu truyền máu, máu toàn phần hoặc 1:1:1, acid tranexamic 2 g tiêm tĩnh mạch một lần trong 3 giờ, calci sau mỗi 2 đơn vị",
+    "Mở ngực cấp cứu: sống 21,3% ở vết thương thấu ngực còn dấu hiệu sống, 0,7% ở chấn thương kín không dấu hiệu sống; EAST 2025 có điều kiện chống REBOA trong chảy máu dưới cơ hoành và khung chậu",
+    "Chấn thương sọ não: cầm máu đe doạ tính mạng trước, mổ thần kinh khẩn ngay sau; CPP ít nhất 60 mmHg; không dùng methylprednisolone liều cao"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Vì sao người chấn thương chết sớm",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nữ 30 tuổi ngã cao 4 m, liệt tứ chi mức C5, HA 72/40, mạch 58, chi ấm, FAST có dịch quanh lách – nhận định nào đúng nhất?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:45 Sốc chấn thương là một cụm lâm sàng",
+        "01:23 Chết vì chảy máu xảy ra rất sớm",
+        "02:06 Rối loạn đông máu có ngay lúc nhập viện",
+        "03:01 Từ tam chứng tới kim cương chết người",
+        "03:59 Vì sao đặt ống sớm có thể làm ngừng tim",
+        "05:00 Chấn thương sọ não: không có huyết áp an toàn",
+        "05:45 Sốc thần kinh không phải sốc tuỷ",
+        "06:26 Phân biệt các loại sốc trong chấn thương",
+        "07:05 Năm cái bẫy khi nhận diện",
+        "07:48 Tình huống: ngã cao 4 mét",
+        "08:34 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "60 phút đầu và hồi sức kiểm soát tổn thương",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Nam 72 tuổi ngã xe đạp, đang dùng chẹn beta, mạch 100, HA 108/70 (chỉ số sốc 0,93), da lạnh, đau bụng trái – nhận định nào phù hợp ACS 2026?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:45 Từ tam chứng tới ACS TQIP 2026",
+        "01:37 xABCDE: chặn chảy máu trước",
+        "02:33 Khi nào kích hoạt quy trình chảy máu khối lượng lớn",
+        "03:20 Đích huyết áp theo kiểu tổn thương (trước khi cầm máu xong)",
+        "04:32 Ngừng dịch tinh thể khi bắt đầu truyền máu",
+        "05:07 Máu toàn phần hay 1:1:1",
+        "05:56 Máu toàn phần: phân tích gộp Ibrahim 2026",
+        "06:46 Nữ tuổi sinh đẻ: truyền RhD dương, đừng chờ",
+        "07:23 Acid tranexamic, calci và tạm dừng đánh giá (ACS 2026)",
+        "08:42 Những thứ đã bỏ",
+        "09:27 Tình huống: người cao tuổi dùng chẹn beta",
+        "10:15 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Kiểm soát nguồn chảy máu và ngừng tim do chấn thương",
+      "youtube": "",
+      "phut": 9,
+      "tinh_huong": "Nam 22 tuổi, vết đâm ngực trái, mất mạch khi tới cấp cứu, còn hoạt động điện tim và đáp ứng đồng tử, dưới 10 phút, có phẫu thuật viên – xử trí ưu tiên?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:37 Phẫu thuật kiểm soát tổn thương: khi nào và ICU làm gì",
+        "01:32 Gãy khung chậu mất ổn định huyết động: WSES độ IV",
+        "02:18 REBOA: các hội không thống nhất",
+        "03:24 Mở ngực cấp cứu: ai được lợi",
+        "04:06 Dấu hiệu sống và quy tắc 4E",
+        "04:48 Ngừng tim do chấn thương: nguyên nhân hồi phục được",
+        "05:21 Ngừng tim do chấn thương: xử trí song song",
+        "06:19 Ngừng tim do chấn thương khác ngừng tim nội khoa",
+        "07:05 Tình huống: vết đâm ngực trái",
+        "07:53 Năm thông điệp mang về"
+      ]
+    },
+    {
+      "ten": "Não, tuỷ, nhóm đặc biệt và tại giường",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nam 45 tuổi tai nạn xe máy, GCS 8, HA 78/50, mạch 128, khung chậu mất vững, eFAST ít dịch Morison – kế hoạch nào đúng nhất?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:34 Đa chấn thương có chấn thương sọ não: ai mổ trước",
+        "01:21 Chấn thương sọ não kèm sốc: các đích",
+        "02:20 Tổn thương tuỷ: WSES/EANS và AO Spine 2024",
+        "03:17 Sốc thần kinh: chọn vận mạch",
+        "04:03 Người cao tuổi, trẻ em, thai phụ",
+        "04:55 Hoá giải thuốc chống đông (ACS 2026)",
+        "05:53 Checklist 60 phút đầu",
+        "06:48 Sáu sai lầm thường gặp",
+        "07:28 Tình huống: khung chậu mất vững kèm GCS 8",
+        "08:35 Tổng kết loạt bài Sốc chấn thương"
+      ]
+    }
+  ]
+}
