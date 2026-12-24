@@ -1,0 +1,103 @@
+{
+  "ten_ngan": "Rối loạn natri máu",
+  "tieu_de": "Rối loạn natri máu 2026: chẩn đoán hạ natri, NaCl 3%, tốc độ điều chỉnh, desmopressin khi quá đà và tăng natri ở người bệnh nặng",
+  "chuyen_khoa": "hoisuc",
+  "nam": 2026,
+  "thu_tu": 27,
+  "an": false,
+  "nguon": "ESICM/ESE/ERBP 2014 (ECPG) · Verbalis 2013 (khuyến cáo chuyên gia Mỹ) · Society for Endocrinology 2016 · AHA/ASA 2023 (xuất huyết dưới nhện) · AGA 2025 (xơ gan) · SALSA 2021 · HIT 2026 · MacMillan 2023 · Seethapathy 2023 · See 2024 · Ayus 2025 · Mark 2026 · Pakchotanon 2024 · Kamel 2026 · Tomkins 2026 · Adrogué–Madias 2000 · Chauhan 2019 · Kitisin 2025 · Lindner 2007 · Funk 2010 · Hardenberg 2024",
+  "tom_tat": "Loạt 4 bài về hạ natri và tăng natri máu ở người lớn, trọng tâm hồi sức. Phần đầu trình bày vasopressin, sự thích nghi của não, mốc 48 giờ và lưu đồ chẩn đoán bằng áp lực thẩm thấu niệu – natri niệu, tiêu chuẩn SIAD và mất muối do não. Phần hai đi vào hạ natri có triệu chứng nặng: NaCl 3% bolus, thử nghiệm SALSA, giới hạn tốc độ, nguy cơ mất myelin do thẩm thấu (ODS) và tranh luận từ dữ liệu 2023–2026. Phần ba nói về điều chỉnh quá đà, desmopressin, hạ natri mạn với hạn chế dịch, urea, vaptan và thử nghiệm HIT 2026. Phần cuối dành cho tăng natri mắc phải trong hồi sức: tính thiếu nước tự do, chọn dịch, tốc độ hạ natri và phòng ngừa.",
+  "diem_chinh": [
+    "Triệu chứng quyết định xử trí, không phải con số: có triệu chứng nặng thì NaCl 3% 150 mL tĩnh mạch trong 20 phút, đo lại natri, tối đa ba liều, tới khi natri tăng 5 mmol/L (ECPG 2014)",
+    "Hạ natri mạn: tăng không quá 10 mmol/L trong 24 giờ đầu và 8 mmol/L mỗi 24 giờ sau; nguy cơ ODS cao (natri ≤ 105, hạ kali, nghiện rượu, suy dinh dưỡng, bệnh gan tiến triển) thì không quá 8 mmol/L trong bất kỳ 24 giờ nào",
+    "ODS hiếm (0,05% trong 22.858 lượt nhập viện, MacMillan 2023); dữ liệu quan sát 2023–2026 gắn điều chỉnh quá chậm với tử vong cao hơn, nhưng chưa thay giới hạn của hướng dẫn",
+    "Nước tiểu tăng trên 100 mL/giờ là dấu báo động quá đà; đã vượt giới hạn: glucose 5% 10 mL/kg trong 1 giờ, cân nhắc desmopressin 2 µg tĩnh mạch, không lặp sớm hơn 8 giờ",
+    "HIT 2026: điều trị có mục tiêu hạ natri mạn không giảm tử vong hoặc tái nhập viện 30 ngày (20,5% so với 21,8%)",
+    "Tăng natri ở hồi sức phần lớn mắc phải trong khoa (77%, Lindner 2007); tăng natri mạn hạ khoảng 10 mmol/L/ngày; pha thuốc bằng glucose 5% đi kèm ít tăng natri hơn trong một nghiên cứu trước–sau (6,6% so với 20%)"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Sinh lý và tiếp cận chẩn đoán hạ natri",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Natri 121, áp lực thẩm thấu niệu 480, natri niệu 62, đẳng thể tích ở người viêm phổi – cần làm gì trước khi kết luận SIAD?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:47 Hạ natri là rối loạn của nước",
+        "01:40 Hạ natri ở bệnh viện và hồi sức",
+        "02:22 Áp lực thẩm thấu hiệu dụng",
+        "03:01 Vasopressin: thẩm thấu và không thẩm thấu",
+        "03:39 Vì sao mốc 48 giờ quan trọng",
+        "04:24 Bước 0: loại trừ hạ natri không nhược trương",
+        "05:19 Lưu đồ ECPG: hai xét nghiệm nước tiểu",
+        "06:16 Vì sao không bắt đầu bằng khám thể tích",
+        "06:56 Tiêu chuẩn chẩn đoán SIAD",
+        "07:42 SIAD hay mất muối do não?",
+        "08:32 Những nguyên nhân không được bỏ sót",
+        "09:29 Tình huống: đọc bộ xét nghiệm",
+        "10:26 Ghi nhớ phần 1"
+      ]
+    },
+    {
+      "ten": "Hạ natri có triệu chứng: NaCl 3% và tốc độ điều chỉnh",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Cụ bà 45 kg dùng thiazide, natri 112, kali 2,9, đang co giật – liều NaCl 3% nào và giới hạn tăng natri bao nhiêu?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:36 Triệu chứng quyết định, không phải con số",
+        "01:09 Giờ đầu: 150 mL NaCl 3% trong 20 phút",
+        "02:01 Những chi tiết làm nên khác biệt",
+        "02:48 SALSA 2021: bolus nhanh hay truyền chậm?",
+        "03:53 Giới hạn và mục tiêu: châu Âu và Mỹ",
+        "04:49 Năm yếu tố nguy cơ mất myelin cao",
+        "05:36 ODS hiếm hơn chúng ta tưởng",
+        "06:26 Mark 2026: điều chỉnh chậm có an toàn hơn?",
+        "07:21 Đọc dữ liệu mới thế nào cho đúng",
+        "08:10 Tình huống: cụ bà co giật",
+        "09:04 Ghi nhớ phần 2"
+      ]
+    },
+    {
+      "ten": "Điều chỉnh quá đà và hạ natri mạn",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Giờ thứ 10, natri đã tăng 10 mmol/L, nước tiểu 250 mL/giờ – xử trí gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:35 Lợi niệu nước: khi kích thích vasopressin biến mất",
+        "01:14 Đã vượt giới hạn: kéo natri lại",
+        "02:01 Desmopressin: chủ động, phản ứng hay cứu vãn?",
+        "03:04 Hạ natri mạn: ECPG theo thể tích",
+        "03:51 Hạn chế dịch: làm đúng và biết khi nào thất bại",
+        "04:46 Bước hai: urea, vaptan, SGLT2",
+        "05:57 Vì sao châu Âu không khuyến cáo vaptan",
+        "06:40 HIT 2026: điều trị tích cực có cứu được người bệnh?",
+        "07:29 Những bối cảnh cần xử trí riêng",
+        "08:28 Tình huống: lợi niệu nước đêm đầu",
+        "09:32 Ghi nhớ phần 3"
+      ]
+    },
+    {
+      "ten": "Tăng natri máu ở người bệnh nặng",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Chấn thương sọ não 70 kg, natri 158, nước tiểu 2 L/ngày – thiếu bao nhiêu nước và bù thế nào?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:36 Tăng natri: phần lớn sinh ra trong hồi sức",
+        "01:15 Ba cơ chế tăng natri",
+        "01:50 Đọc nước tiểu trong tăng natri",
+        "02:30 Tính thiếu nước tự do",
+        "03:12 Chọn dịch: natri trong mỗi lít",
+        "03:52 Tốc độ hạ natri: khuyến cáo kinh điển",
+        "04:32 Hạ nhanh có hại ở người lớn không?",
+        "05:29 Phòng tăng natri mắc phải trong hồi sức",
+        "06:11 Tình huống: chấn thương sọ não ngày 5",
+        "07:12 Ôn tập toàn loạt: năm thông điệp"
+      ]
+    }
+  ]
+}
