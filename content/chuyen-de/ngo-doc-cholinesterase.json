@@ -1,0 +1,100 @@
+{
+  "ten_ngan": "Ngộ độc ức chế cholinesterase",
+  "tieu_de": "Ngộ độc thuốc ức chế cholinesterase 2026: phospho hữu cơ, carbamate, atropine nhân đôi liều, pralidoxime, hội chứng trung gian và chất độc thần kinh",
+  "chuyen_khoa": "hoisuc",
+  "nam": 2026,
+  "thu_tu": 25,
+  "an": false,
+  "nguon": "AHA 2025 (Part 10) · Bộ Y tế 2015 · Goldfrank 11e · Irwin và Rippe 9e · Eddleston 2004, 2005, 2008, 2009 · Pawar 2006 · Abedin 2012 · Jayawardane 2008 · Cochrane 2011 · Umbrella review WestJEM 2026 · Peter 2014 · Hulse 2019",
+  "tom_tat": "Chuyên đề gồm 4 bài về ngộ độc phospho hữu cơ và carbamate. Phần đầu trình bày quá trình ức chế, tái hoạt hoá và lão hoá men, vì sao mỗi hoạt chất diễn tiến một kiểu, ba cơ chế suy hô hấp và giới hạn của xét nghiệm men cholinesterase. Phần điều trị đi vào atropine nhân đôi liều tới đích tim phổi theo AHA 2025 và thử nghiệm Abedin 2012, có đối chiếu phác đồ Bộ Y tế 2015; rồi hai thử nghiệm pralidoxime trái chiều, liều theo từng nguồn, chọn thuốc giãn cơ khi đặt nội khí quản và những điều trị bổ trợ không nên dùng thường quy. Phần cuối nói về hội chứng trung gian, ngộ độc carbamate, chất độc thần kinh, bệnh thần kinh muộn, tiêu chuẩn ra viện và lưu đồ giờ đầu.",
+  "diem_chinh": [
+    "Mỗi hoạt chất một bệnh: tử vong chlorpyrifos 8%, fenthion 16,2%, dimethoate 23,1%; men lão hoá sau khoảng 3,7 giờ ở nhóm dimethyl, 31 giờ ở nhóm diethyl, carbamate không lão hoá",
+    "Mạch nhanh, tăng huyết áp không loại trừ ngộ độc phospho hữu cơ; không chờ kết quả men cholinesterase mới điều trị",
+    "Atropine 1–2 mg tĩnh mạch (hôn mê 1,8–3 mg, trẻ em 0,02 mg/kg), nhân đôi mỗi 5 phút; thử nghiệm Abedin 2012: atropin hoá sau 24 phút so với 152 phút, tử vong 8% so với 22,5%",
+    "Đích atropin hoá là phổi trong, mạch trên 80, huyết áp tâm thu trên 80 mmHg; đạt đích thì truyền 10–20% tổng liều nạp mỗi giờ (AHA tối đa 2 mg/giờ)",
+    "Pralidoxime: AHA 2025 xếp 2a, nhưng hai thử nghiệm trái chiều; có lý nhất với nhóm diethyl và khi tới sớm, không tiêm nhanh",
+    "Đặt nội khí quản sớm khi hôn mê, yếu cơ; dùng rocuronium, không dùng succinylcholine hay mivacurium",
+    "Từ giờ 24 đến 96, mỗi ca trực thử nhấc đầu khỏi giường: yếu cơ gấp cổ là dấu đầu tiên của hội chứng trung gian, atropine không chữa được"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Cơ chế và nhận diện",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nữ 28 tuổi cạnh chai thuốc trừ sâu không rõ nhãn: lơ mơ, đồng tử 1 mm, giật bó cơ, nhưng mạch 122 và HA 160/95 – có loại trừ ngộ độc phospho hữu cơ không?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:54 Cùng nhóm độc tính, tử vong khác gấp ba",
+        "01:44 Ức chế, tái hoạt hoá và lão hoá men",
+        "02:41 Cùng một liều pralidoxime, ba đáp ứng khác nhau",
+        "03:26 Phospho hữu cơ và carbamate khác nhau ở đâu",
+        "04:01 Mỗi nhóm thụ thể một thuốc giải",
+        "04:44 Ba cơ chế suy hô hấp",
+        "05:21 Ba thời điểm nguy hiểm",
+        "06:15 Men cholinesterase: chỉ là dấu ấn phơi nhiễm",
+        "07:07 Bốn bẫy tại giường",
+        "07:47 Tình huống: co đồng tử nhưng mạch nhanh",
+        "08:37 Ghi nhớ phần 1"
+      ]
+    },
+    {
+      "ten": "Atropine: nhân đôi liều tới đích tim phổi",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Nam 45 tuổi đã tiêm atropine 2 mg, 4 mg rồi 8 mg cách nhau 5 phút; phổi còn ran lan toả hai bên, mạch 88, HA 96/60 – bước tiếp theo?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:39 RCT Abedin 2012: nhân đôi liều so với tiêm nhắc quy ước",
+        "01:33 Đạt đích nhanh hơn, ít quá liều hơn",
+        "02:06 Từ tiêm nhắc liều cố định tới nhân đôi liều",
+        "03:01 Năm đích atropin hoá",
+        "03:40 Phác đồ nhân đôi liều",
+        "04:26 Nhân đôi liều: con số tăng nhanh thế nào",
+        "05:13 Ngộ độc atropine: nhận ra và xử trí",
+        "05:50 Bốn bẫy khi dùng atropine",
+        "06:30 Tình huống: liều thứ tư",
+        "07:22 Ghi nhớ phần 2"
+      ]
+    },
+    {
+      "ten": "Oxime, đường thở và những gì không nên làm",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nam 50 tuổi uống dimethoate, tới viện sau 10 giờ, đã atropin hoá và đặt nội khí quản – có nên dùng pralidoxime?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:39 Pralidoxime: hai thử nghiệm, hai kết luận",
+        "01:40 Vì sao hai thử nghiệm khác nhau",
+        "02:24 Khuyến cáo hiện nay về oxime",
+        "03:20 Liều pralidoxime theo nguồn",
+        "04:31 Khi nào oxime có lý nhất",
+        "05:11 Đường thở và an thần",
+        "06:07 Khử độc tiêu hoá: ít hơn là tốt hơn",
+        "07:01 Điều trị bổ trợ: tín hiệu yếu, không thường quy",
+        "07:49 Tình huống: dimethoate tới muộn",
+        "08:44 Ghi nhớ phần 3"
+      ]
+    },
+    {
+      "ten": "Hội chứng trung gian, carbamate, chất độc thần kinh",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Nam 38 tuổi ngộ độc fenthion, ngày 3 tỉnh, phổi trong, nhưng không nhấc được đầu khỏi gối, sụp mi, thở nông 28 lần/phút – xử trí?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:37 Hội chứng trung gian không hiếm",
+        "01:13 Hội chứng trung gian diễn ra thế nào",
+        "01:55 Checklist từ giờ 24 đến ngày 4",
+        "02:28 Carbamate: điều trị giống, diễn tiến khác",
+        "03:25 Chất độc thần kinh: những gì khác",
+        "04:19 Bệnh thần kinh muộn và tiêu chuẩn ra viện",
+        "05:06 Lưu đồ giờ đầu",
+        "05:52 Tám sai lầm thường gặp",
+        "06:21 Tình huống: ngày thứ ba",
+        "07:11 Ghi nhớ toàn loạt"
+      ]
+    }
+  ]
+}
