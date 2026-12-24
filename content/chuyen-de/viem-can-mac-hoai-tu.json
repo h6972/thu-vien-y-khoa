@@ -1,0 +1,100 @@
+{
+  "ten_ngan": "Viêm cân mạc hoại tử",
+  "tieu_de": "Viêm cân mạc hoại tử 2026: nhận diện sớm và giới hạn của LRINEC, thời điểm cắt lọc, kháng sinh kháng độc tố, hồi sức, hoại thư Fournier và dự phòng người tiếp xúc",
+  "chuyen_khoa": "nhiem",
+  "nam": 2026,
+  "thu_tu": 26,
+  "an": false,
+  "nguon": "WSES 2022 · WSES/SIS-E 2018 · IDSA 2014 · SURFAST 2025 (Charlier) · Đồng thuận Trung Quốc 2025 (Zhou) · EAU 2026 · UKHSA 2023 · ECHM 2017 · Hua 2023 · Stevens 2017 · Fernando 2019 · Nawijn 2020 · Babiker 2021 · Lyons 2023 · Mitaka 2026 · Darenberg 2003 · INSTINCT 2017 · Parks 2018 · ACCUTE 2020 · INFECT 2019 · Hall 5e (2024)",
+  "tom_tat": "Loạt 4 bài về nhiễm trùng mô mềm hoại tử ở người lớn trong hồi sức. Phần đầu trình bày bệnh sinh do độc tố và huyết khối vi mạch, ba tín hiệu buộc phải gọi phẫu thuật, giá trị và giới hạn của thang LRINEC và hình ảnh học. Phần phẫu thuật bàn về thời điểm cắt lọc, kỹ thuật cắt tới mô chảy máu, mổ lại có kế hoạch và những việc không được làm chậm phòng mổ. Phần kháng sinh đi từ phác đồ kinh nghiệm theo các hội, clindamycin và linezolid kháng độc tố, liều 24 giờ đầu theo từng nguồn, tới xuống thang và thời điểm ngừng. Phần cuối nói về hồi sức, bằng chứng của globulin miễn dịch, oxy cao áp và reltecimod, hoại thư Fournier, các thể đặc biệt, dự phòng người tiếp xúc và danh mục việc cần làm trong sáu giờ đầu.",
+  "diem_chinh": [
+    "Khoảng 50% bị chẩn đoán nhầm lúc đầu và chỉ 40% có sốt; đau không tương xứng, nhiễm độc toàn thân, lan nhanh dù đã dùng kháng sinh là ba tín hiệu gọi phẫu thuật",
+    "LRINEC ≥ 6 chỉ nhạy 68,2% (Fernando 2019): điểm thấp không loại trừ; hình ảnh học không được làm chậm mổ (WSES/SIS-E 1A)",
+    "Mổ trong 6 giờ: tử vong 19% so với 32% khi trì hoãn (WSES 2022); chậm nhất 12 giờ (1B), mổ lại sau 12–24 giờ (1C)",
+    "Nghi liên cầu nhóm A: thêm clindamycin hoặc linezolid vào beta-lactam trong 48–72 giờ đầu, không dùng clindamycin đơn độc; tử vong 6,5% so với 11,0% (Babiker 2021, liên cầu nhóm A xâm lấn, nghiên cứu quan sát)",
+    "Ngừng kháng sinh 48–72 giờ sau lần cắt lọc cuối nếu cải thiện và hết sốt (SURFAST 2025); Hall 2024 thận trọng hơn, tổng 7–14 ngày",
+    "Globulin miễn dịch chỉ cân nhắc khi liên cầu nhóm A kèm sốc độc tố (WSES/SIS-E 2B, IDSA cho là chưa đủ bằng chứng); oxy cao áp không được làm chậm phẫu thuật; hoại thư Fournier cần cắt lọc dưới 24 giờ"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Bệnh sinh và nhận diện sớm",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Nam 42 tuổi, đau cẳng chân tăng dần 24 giờ sau va chạm, viêm họng 3 ngày trước, tự uống ibuprofen, HA 92/58, LRINEC 8 – việc cần làm ngay là gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:54 Hiếm gặp nhưng tử vong cao",
+        "01:39 Ba trục phân loại",
+        "02:35 Vì sao kháng sinh đơn độc thất bại",
+        "03:32 Ai mắc, do vi khuẩn nào",
+        "04:30 Ba tín hiệu buộc phải gọi phẫu thuật",
+        "05:11 Dấu hiệu khám và LRINEC: đặc hiệu, nhưng không nhạy",
+        "05:51 LRINEC: cộng điểm một ví dụ",
+        "06:44 Hình ảnh: hữu ích, nhưng không được làm chậm mổ",
+        "07:29 Từ nghi ngờ đến phòng mổ",
+        "07:59 Finger test và những gì thấy trong mổ",
+        "08:42 Tình huống: đau cẳng chân sau va chạm",
+        "09:38 Ghi nhớ phần 1"
+      ]
+    },
+    {
+      "ten": "Kiểm soát ổ nhiễm: mổ sớm, mổ lại",
+      "youtube": "",
+      "phut": 7,
+      "tinh_huong": "Mười giờ sau lần cắt lọc đầu, vùng đỏ lan vượt ranh giới đã vẽ, noradrenaline phải tăng liều – chờ lịch mổ lại 24 giờ hay làm gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:40 Mỗi giờ đều có giá trị",
+        "01:26 Mổ khi nào, mổ ở đâu",
+        "02:10 Cắt lọc: tới mô chảy máu",
+        "02:41 Mổ lại có kế hoạch",
+        "03:18 Cắt cụt, áp lực âm, tái tạo",
+        "04:02 Những thứ không được đứng trước phòng mổ",
+        "04:32 Hành trình sau lần mổ đầu",
+        "04:55 Tình huống: ranh giới lan sau mổ",
+        "05:44 Ghi nhớ phần 2"
+      ]
+    },
+    {
+      "ten": "Kháng sinh: phổ, kháng độc tố, liều, thời gian",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Đang piperacillin/tazobactam, vancomycin và clindamycin; mô sâu mọc S. pyogenes nhạy penicillin, đã mổ 3 lần, lần cuối sạch – phác đồ tiếp theo?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:37 Tám nguyên tắc của mạng lưới SURFAST",
+        "01:27 Phác đồ kinh nghiệm: các hội nói gì",
+        "02:25 Khi nào mở rộng phổ",
+        "03:24 SURFAST: ba lưu đồ theo vị trí",
+        "04:08 Clindamycin và linezolid",
+        "05:02 Babiker 2021: clindamycin bổ trợ",
+        "05:46 Liều người lớn, 24 giờ đầu: theo từng nguồn",
+        "07:04 Khi đã có vi sinh",
+        "07:51 Ngừng kháng sinh khi nào",
+        "08:50 Tình huống: xuống thang",
+        "09:45 Ghi nhớ phần 3"
+      ]
+    },
+    {
+      "ten": "Hồi sức, điều trị hỗ trợ, Fournier và dự phòng",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nam 63 tuổi đái tháo đường dùng thuốc ức chế SGLT-2, sưng đau bìu, da bìu hoại tử, lép bép, HA 85/50 sau 2 lít dịch – hướng xử trí đúng nhất?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:40 Hồi sức: những nét riêng của NSTI",
+        "01:29 Chăm sóc nền tại hồi sức",
+        "02:10 Globulin miễn dịch tĩnh mạch: ba nghiên cứu",
+        "03:09 IVIG, oxy cao áp, reltecimod: các hội nói gì",
+        "04:15 Hoại thư Fournier",
+        "05:23 Giảm bạch cầu, thai kỳ, trẻ em",
+        "06:06 Người nhà của ca liên cầu nhóm A xâm lấn",
+        "07:04 Checklist sáu giờ đầu",
+        "07:38 Tình huống: đau bìu ở người đái tháo đường",
+        "08:42 Ghi nhớ toàn loạt"
+      ]
+    }
+  ]
+}
