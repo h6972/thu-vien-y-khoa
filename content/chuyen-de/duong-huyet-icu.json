@@ -1,0 +1,102 @@
+{
+  "ten_ngan": "Kiểm soát đường huyết ICU",
+  "tieu_de": "Kiểm soát đường huyết ở người bệnh nặng 2026: tăng đường huyết do stress, từ Leuven đến TGC-fast, ngưỡng 10 và mục tiêu 7,8–10 mmol/L, phác đồ insulin truyền và chuyển tiếp",
+  "chuyen_khoa": "noitiet",
+  "nam": 2026,
+  "thu_tu": 24,
+  "an": false,
+  "nguon": "SCCM 2024 (kiểm soát đường huyết ở người bệnh nặng) · ADA Standards of Care 2026 · SCCM 2012 · JBDS-IP 2022–2023 · ESPEN 2023 · SSC 2026 · ACP 2011 · Van den Berghe 2001, 2006 · VISEP 2008 · Glucontrol 2009 · NICE-SUGAR 2009, 2012 · Wiener 2008 · Griesdale 2009 · Yatabe 2017 · EPaNIC 2011 · CONTROLING 2021 · LUCID 2022 · TGC-fast (Gunst 2023) · HALF-PINT 2017 · Marik – Bellomo 2013 · Krinsley 2013 · Egi 2008, 2016 · Roberts 2015 · Inoue 2013 · Goldberg 2004 · Van den Berghe 2024",
+  "tom_tat": "Chuyên đề thứ ba của seri Rối loạn đường huyết cấp, gồm 4 bài. Phần đầu trình bày cơ chế tăng đường huyết do stress, vai trò HbA1c và ba miền tăng – hạ – dao động. Phần hai đọc lại hai mươi năm thử nghiệm từ Leuven, NICE-SUGAR tới TGC-fast, CONTROLING và LUCID, cùng lý do các kết quả trái ngược nhau. Phần ba nói về ngưỡng bắt đầu insulin, mục tiêu theo các hội, nhóm đặc biệt, chọn mẫu máu và tần suất đo. Phần cuối là thực hành: lưu đồ sáu bước, pha insulin, phác đồ Yale và VRIII, xử trí khi ngừng nuôi ăn hay dùng corticoid, và chuyển sang insulin dưới da.",
+  "diem_chinh": [
+    "Bắt đầu insulin khi glucose ≥ 10 mmol/L hai lần liên tiếp, sau khi rà nguồn glucose; mục tiêu thực hành 7,8–10,0 mmol/L",
+    "Không nhắm 4,4–7,7 mmol/L (SCCM 2024); NICE-SUGAR 2009: tử vong 90 ngày 27,5% so với 24,9%, hạ đường huyết nặng 6,8% so với 0,5%",
+    "Làm HbA1c cho mọi người đái tháo đường và mọi người glucose > 7,8 mmol/L lúc nhập viện (ADA)",
+    "Sốc, vận mạch, phù: ưu tiên máu động mạch hoặc tĩnh mạch; đo mỗi giờ khi chưa ổn định",
+    "Glucose < 3,9 mmol/L khi đang truyền: ngừng insulin, cho glucose tĩnh mạch, đo lại sau 15 phút",
+    "Chuyển sang tiêm dưới da: tiêm insulin nền 2 giờ trước khi ngừng truyền; đái tháo đường típ 1 luôn cần insulin nền"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Tăng đường huyết do stress và ba miền",
+      "youtube": "",
+      "phut": 12,
+      "tinh_huong": "Sốc nhiễm khuẩn, không đái tháo đường, glucose 13,2 rồi 12,8 mmol/L, HbA1c 5,6% – nhận định và xử trí?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:49 Ba con số, ba mục đích",
+        "01:45 Đáp ứng thần kinh – nội tiết và viêm",
+        "02:40 Cơ chế nào, đích điều trị nấy",
+        "03:33 Hai cách nhìn tăng đường huyết do stress",
+        "04:38 Cùng một con số, hai ý nghĩa khác nhau",
+        "05:48 Từ một con số đến ba miền",
+        "06:49 Người có ĐTĐ dung nạp glucose cao khác",
+        "07:43 Miền thứ ba: hạ đường huyết và nền đường huyết mạn",
+        "08:50 Khi nào hạ đường huyết sắp xảy ra",
+        "09:36 Tình huống: sốc nhiễm khuẩn, glucose 13",
+        "10:44 Ghi nhớ phần 1"
+      ]
+    },
+    {
+      "ten": "Hai mươi năm thử nghiệm: từ Leuven đến TGC-fast",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Đồng nghiệp đề xuất quay lại mục tiêu 4,4–6,1 mmol/L vì Leuven I giảm tử vong – phản biện thế nào?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:41 Từ lời hứa đến thận trọng",
+        "01:31 Leuven I 2001: lời hứa của đẳng đường huyết",
+        "02:22 Leuven II, VISEP, Glucontrol: lời hứa không được lặp lại",
+        "03:13 NICE-SUGAR 2009: thử nghiệm thay đổi thực hành",
+        "04:00 Phân tích gộp: cùng một hình ảnh suốt 15 năm",
+        "04:45 Mảnh ghép bị bỏ quên: dinh dưỡng",
+        "05:24 TGC-fast 2023: câu hỏi gốc, bối cảnh mới",
+        "06:13 Mục tiêu theo nền đường huyết: CONTROLING và LUCID",
+        "07:19 Bốn lý do các thử nghiệm trái ngược nhau",
+        "08:06 Tình huống: đề xuất quay lại 4,4–6,1",
+        "09:07 Ghi nhớ phần 2"
+      ]
+    },
+    {
+      "ten": "Ngưỡng, mục tiêu và đo đường huyết",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Đang sốc, phù, truyền insulin 3 đv/giờ, máy đầu ngón báo 3,6 mmol/L – xử trí gì trước?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:35 Khuyến cáo trung tâm của SCCM 2024",
+        "01:37 Ngưỡng bắt đầu và mục tiêu theo các hội",
+        "02:33 Bản đồ dải glucose trong hồi sức",
+        "03:15 Các nhóm cần cân nhắc riêng",
+        "04:37 Lấy máu ở đâu: thứ bậc mẫu máu",
+        "05:29 Sai số lớn nhất ở đúng vùng nguy hiểm nhất",
+        "06:10 Đo bao lâu một lần khi truyền insulin",
+        "07:01 Từng phút trễ đều có ý nghĩa · CGM đến đâu",
+        "08:14 Ba chỉ số tối thiểu cho một khoa hồi sức",
+        "08:53 Tình huống: máy đầu ngón báo 3,6",
+        "09:52 Ghi nhớ phần 3"
+      ]
+    },
+    {
+      "ten": "Insulin tại giường: pha, phác đồ, chuyển tiếp",
+      "youtube": "",
+      "phut": 12,
+      "tinh_huong": "70 kg, insulin truyền ổn định 2 đv/giờ, đã ăn được – liều insulin nền dưới da ban đầu theo ADA?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:32 Lưu đồ sáu bước tại giường",
+        "01:22 Năm tiêu chí tối thiểu của SCCM 2024",
+        "02:11 Pha insulin bơm tiêm điện",
+        "02:58 Phác đồ mẫu 1: Yale, hai biến đầu vào",
+        "04:02 Phác đồ mẫu 2: VRIII của JBDS (đv/giờ = mL/giờ)",
+        "04:52 Hạ đường huyết, ngừng nuôi ăn, corticoid",
+        "06:14 Chuyển sang tiêm dưới da: ai, khi nào, bao nhiêu",
+        "07:34 Quy đổi theo cân nặng: người bệnh 70 kg",
+        "08:15 Tình huống: tính liều chuyển tiếp",
+        "09:32 Bảy sai lầm thường gặp tại giường",
+        "10:14 Thông điệp của loạt bài"
+      ]
+    }
+  ]
+}

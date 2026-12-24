@@ -1,0 +1,98 @@
+{
+  "ten_ngan": "Hạ đường huyết cấp cứu",
+  "tieu_de": "Hạ đường huyết cấp cứu 2026: ngưỡng và phân mức, mẫu máu tới hạn, G10 hay G50, ngộ độc sulfonylurea, hạ đường huyết trong hồi sức và lưu đồ tại giường",
+  "chuyen_khoa": "noitiet",
+  "nam": 2026,
+  "thu_tu": 23,
+  "an": false,
+  "nguon": "ADA Standards of Care 2026 · JBDS 2023 (hạ đường huyết nội viện) · IHSG 2017 · Endocrine Society 2009 và 2023 · Bộ Y tế 2014 · NICE-SUGAR 2009 và 2012 · Zoungas 2010 (ADVANCE) · Krinsley 2007 · Moore 2005 · Rickels 2016 · Fasano 2008 · Glatstein 2012 · Johansen 2018 · Watson 2023 · Hall 2024",
+  "tom_tat": "Chuyên đề thứ hai của seri Rối loạn đường huyết cấp, gồm 4 bài. Phần đầu trình bày ngưỡng và phân mức theo từng văn bản, vùng sắp hạ đường huyết, chuỗi phòng vệ và hậu quả tim mạch. Phần hai đi từ nhóm thuốc, lỗi hệ thống tới mẫu máu tới hạn và cách đọc insulin, C-peptid, proinsulin, β-hydroxybutyrat ở người không đái tháo đường. Phần ba là xử trí: glucose uống, glucose tĩnh mạch, glucagon, octreotide trong hạ đường huyết do sulfonylurea và quá liều insulin. Phần cuối dành cho hồi sức: bài học NICE-SUGAR, lưu đồ 5 nhánh, bảng quy đổi glucose tĩnh mạch ra mililit và đối chiếu phác đồ Bộ Y tế 2014.",
+  "diem_chinh": [
+    "Trong bệnh viện, glucose < 4,0 mmol/L ở người đái tháo đường là cấp cứu, có hay không có triệu chứng; 4,0–6,0 lặp lại khi dùng insulin hoặc sulfonylurea là vùng sắp hạ (JBDS 2023)",
+    "Người không đái tháo đường: lấy mẫu máu tới hạn ngay trong cơn, trước khi tiêm glucose, nếu không làm chậm điều trị",
+    "Glucose uống 15–20 g, đo lại sau 10–15 phút; tĩnh mạch 100 mL G20 hoặc 200 mL G10 trong 15 phút, hạn chế G50",
+    "Glucagon chỉ dùng khi chưa có đường truyền, một lần; tránh khi ngộ độc sulfonylurea hoặc cạn glycogen",
+    "Hạ đường huyết do sulfonylurea: theo dõi ít nhất 24 giờ, suy thận tới 36 giờ; tái hạ thì octreotide 50 µg dưới da mỗi 6 giờ",
+    "Hồi sức: gắn insulin với nguồn glucose, mỗi khi ngừng nuôi ăn thì giảm insulin hoặc thêm dextrose"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Định nghĩa, sinh lý phòng vệ và hậu quả",
+      "youtube": "",
+      "phut": 8,
+      "tinh_huong": "Viêm phổi, insulin nền buổi tối, ăn kém, glucose 6 giờ sáng 4,6 rồi 4,3 mmol/L, không triệu chứng – giữ nguyên y lệnh được không?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:40 Một ngưỡng cảnh báo, ba mức độ",
+        "01:43 Bốn là sàn, và vùng sắp hạ đường huyết",
+        "02:27 Trong bệnh viện, hạ đường huyết rất thường gặp",
+        "03:04 Chuỗi phòng vệ xếp theo ngưỡng glucose",
+        "03:58 Hai nhóm triệu chứng và những biểu hiện đánh lừa",
+        "04:37 Khi cơ thể không còn báo động",
+        "05:25 Hạ đường huyết là một stress tim mạch",
+        "06:18 Tình huống: glucose 4,3 mỗi sáng",
+        "07:08 Ghi nhớ phần 1"
+      ]
+    },
+    {
+      "ten": "Nguyên nhân, mẫu máu tới hạn và chẩn đoán",
+      "youtube": "",
+      "phut": 9,
+      "tinh_huong": "Nữ 32 tuổi, không đái tháo đường, glucose 2,2 mmol/L, insulin rất cao, C-peptid và proinsulin thấp, sàng lọc sulfonylurea âm tính – nghĩ đến gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:33 Ba nhóm thuốc và người có nguy cơ cao",
+        "01:28 Nhiều cơn hạ đến từ hệ thống, không phải từ bệnh",
+        "02:28 Hỏi bối cảnh trước, rồi hỏi ceton",
+        "03:26 Mẫu máu tới hạn: lấy trong cơn, trước khi tiêm glucose",
+        "04:13 Đọc mẫu máu tới hạn (glucose dưới 3,0 mmol/L)",
+        "05:06 Sáu bẫy chẩn đoán",
+        "05:48 Năm nhánh xử trí theo tri giác và đường ăn",
+        "06:18 Theo dõi bao lâu, cho về khi nào",
+        "07:08 Tình huống: hạ đường huyết tái diễn, không đái tháo đường",
+        "08:10 Ghi nhớ phần 2"
+      ]
+    },
+    {
+      "ten": "Xử trí cơn hạ, hạ kéo dài và ngộ độc",
+      "youtube": "",
+      "phut": 12,
+      "tinh_huong": "Nữ 78 tuổi dùng glibenclamid, tổn thương thận cấp, đang truyền G10 mà glucose tụt lại 3,2 mmol/L – bước tiếp theo?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:39 Glucose uống: bao nhiêu gram, đo lại khi nào",
+        "01:53 Moore 2005: G10 so với G50",
+        "03:13 Glucose tĩnh mạch theo JBDS",
+        "04:30 Glucagon: hữu ích khi nào, vô ích khi nào",
+        "05:41 Hết cơn chưa phải hết việc",
+        "06:41 Vòng xoắn sulfonylurea và chỗ octreotide cắt",
+        "07:32 Octreotide: bằng chứng và liều",
+        "08:47 Quá liều insulin: một kho insulin giải phóng dần",
+        "09:43 Tình huống: glibenclamid và tổn thương thận cấp",
+        "10:48 Ghi nhớ phần 3"
+      ]
+    },
+    {
+      "ten": "Hạ đường huyết trong hồi sức và tại giường",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Sốc nhiễm khuẩn, nuôi ăn ngừng 6 giờ để mở khí quản, insulin vẫn chạy, glucose 2,6 mmol/L – xử trí ngay và nguyên nhân gốc?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:45 Mục tiêu chặt: nhiều hạ đường huyết hơn, tử vong cao hơn",
+        "01:28 Ai dễ hạ đường huyết trong hồi sức",
+        "02:12 NICE-SUGAR 2012: hạ đường huyết và tử vong",
+        "02:58 Dấu chỉ điểm hay nguyên nhân: cùng một hành động",
+        "03:40 Phòng ngừa theo hệ thống",
+        "04:30 Lưu đồ tại giường: glucose dưới 4,0 mmol/L",
+        "05:49 Quy đổi liều glucose tĩnh mạch ra mililit",
+        "06:43 Phác đồ Bộ Y tế 2014 và hướng dẫn quốc tế",
+        "07:59 Tám sai lầm thường gặp",
+        "08:38 Tình huống: ngừng nuôi ăn để mở khí quản",
+        "09:44 Thông điệp toàn loạt"
+      ]
+    }
+  ]
+}

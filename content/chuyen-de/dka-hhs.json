@@ -1,0 +1,100 @@
+{
+  "ten_ngan": "DKA – HHS",
+  "tieu_de": "Toan ceton và tăng áp lực thẩm thấu do đái tháo đường 2026: tiêu chuẩn đồng thuận 2024, dịch – kali – insulin, HHS, DKA bình đường huyết và lưu đồ tại giường",
+  "chuyen_khoa": "noitiet",
+  "nam": 2026,
+  "thu_tu": 22,
+  "an": false,
+  "nguon": "Đồng thuận ADA/EASD/JBDS/AACE/ENDO 2024 (Umpierrez 2024) · JBDS-DKA 2022 · JBDS-HHS 2022 · ADA Standards of Care 2026 · ISPAD 2022 · ADA 2009 · Bộ Y tế 2014 · Pasquel 2020 · Self 2020 · SCOPE-DKA · Liu 2024 · Szabó 2024 · Sharma 2025 (DEKODE) · Hsia 2012 · El Feky 2025 · Chua 2011 · Glaser 2001 · PECARN FLUID 2018 · Fralick 2017 · Goldenberg 2016 · Demidowich 2026",
+  "tom_tat": "Chuyên đề thứ nhất của seri Rối loạn đường huyết cấp, gồm 4 bài. Phần đầu trình bày một trục thiếu insulin với ba thể bệnh (toan ceton, tăng áp lực thẩm thấu, thể hỗn hợp), DKA bình đường huyết do thuốc ức chế SGLT2, tiêu chuẩn chẩn đoán của các văn bản và vì sao phải đo β-hydroxybutyrat. Phần hai đi theo trình tự điều trị DKA: dịch truyền, ba ngưỡng kali, insulin và thời điểm giảm liều kèm dextrose. Phần ba bàn về bicarbonat, tiêu chuẩn hết DKA, tốc độ hạ áp lực thẩm thấu trong HHS và các nhóm đặc biệt. Phần cuối nói về biến chứng, phù não, lưu đồ tại giường, bảng tốc độ bơm insulin và đối chiếu phác đồ Bộ Y tế 2014.",
+  "diem_chinh": [
+    "Glucose bình thường không loại trừ DKA: tiêu chuẩn mới là glucose ≥ 11,1 mmol/L hoặc đã biết đái tháo đường, kèm β-OHB ≥ 3,0 mmol/L và toan",
+    "Dịch đẳng trương 500–1.000 mL/giờ trong 2–4 giờ đầu, ưu tiên dịch cân bằng khi sẵn có; đủ và kịp quan trọng hơn loại dịch",
+    "Kali trước, insulin sau: K < 3,5 mmol/L thì hoãn insulin và bù kali; 3,5–5,0 bù vào dịch; > 5,0 chưa bù",
+    "Insulin 0,1 đv/kg/giờ; khi glucose < 14 mmol/L thì thêm glucose 10% và giảm còn 0,05 đv/kg/giờ, không ngừng insulin khi ceton còn cao",
+    "Hết DKA khi ceton < 0,6 mmol/L và pH ≥ 7,3; chuyển insulin dưới da chồng lấp 1–2 giờ",
+    "HHS: hạ áp lực thẩm thấu 3–8 mOsm/kg/giờ, natri giảm không quá 10 mmol/L trong 24 giờ, heparin dự phòng"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Sinh lý bệnh và chẩn đoán",
+      "youtube": "",
+      "phut": 12,
+      "tinh_huong": "58 tuổi, đái tháo đường típ 2 dùng empagliflozin, ngày 2 sau mổ: glucose 9,5, β-OHB 5,2 mmol/L, pH 7,15 – nhận định và xử trí thế nào?",
+      "moc": [
+        "00:00 Mở đầu",
+        "01:05 Một phần ba số cơn là thể hỗn hợp",
+        "01:56 Thiếu insulin, hormone đối kháng và sinh ceton",
+        "02:51 HHS ít ceton, mất nước nhiều, kali đánh lừa",
+        "04:10 DKA bình đường huyết do thuốc ức chế SGLT2",
+        "05:10 Tiêu chuẩn DKA: bốn văn bản, ba thành phần",
+        "06:11 Tiêu chuẩn HHS và thể hỗn hợp",
+        "07:14 Vì sao phải đo β-hydroxybutyrat",
+        "08:20 Sáu bẫy đến từ một con số đơn lẻ",
+        "09:09 Phân độ DKA và nơi điều trị",
+        "09:55 Tình huống: sau mổ, glucose 9,5",
+        "10:55 Ghi nhớ phần 1"
+      ]
+    },
+    {
+      "ten": "Điều trị DKA: dịch, kali, insulin",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "22 tuổi, 60 kg, bỏ insulin 3 ngày: glucose 28, pH 6,98, kali 3,2 mmol/L – truyền insulin ngay hay chờ?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:45 Làm gì vào lúc nào",
+        "01:43 Dịch là bước đầu tiên",
+        "02:47 Dịch cân bằng hay NaCl 0,9%",
+        "03:55 Quy tắc ba ngưỡng kali",
+        "04:54 Có phác đồ, hạ kali vẫn rất thường gặp",
+        "05:29 Insulin 0,1 đv/kg/giờ: pha, theo dõi, tăng liều",
+        "06:28 Glucose dưới 14: giảm insulin, thêm dextrose, không ngừng",
+        "07:24 Khuyến cáo đúng, áp dụng chưa đúng lúc",
+        "08:09 Insulin nền sớm và insulin dưới da",
+        "09:11 Tình huống: pH 6,98, kali 3,2",
+        "10:16 Ghi nhớ phần 2"
+      ]
+    },
+    {
+      "ten": "Bicarbonat, hết DKA, HHS và nhóm đặc biệt",
+      "youtube": "",
+      "phut": 11,
+      "tinh_huong": "Nữ 78 tuổi, lú lẫn 5 ngày, glucose 45, Na 148 mmol/L, áp lực thẩm thấu 363 mOsm/kg – xử trí ban đầu?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:40 Bicarbonat và phosphat: không thường quy",
+        "01:52 Hết DKA: đo bằng ceton, chuyển dưới da có chồng lấp",
+        "03:00 Những việc không nên làm",
+        "03:47 HHS: mục tiêu tốc độ, không chỉ mục tiêu đích",
+        "04:31 Natri tăng khi glucose giảm: đừng hoảng",
+        "05:22 Insulin trong HHS: cùng liều, khác thời điểm",
+        "06:23 Kali, heparin, bàn chân và tiêu chuẩn hết HHS",
+        "07:17 Các nhóm đặc biệt",
+        "08:26 Tình huống: HHS ở người già nhiễm trùng tiết niệu",
+        "09:42 Ghi nhớ phần 3"
+      ]
+    },
+    {
+      "ten": "Biến chứng, phù não và áp dụng tại giường",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "70 kg, bơm insulin 7 mL/giờ (1 đv/mL), giờ thứ 6 glucose 12, β-OHB 2,8 mmol/L – y lệnh tiếp theo?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:37 Biến chứng do điều trị: phần lớn phòng được",
+        "01:35 PECARN FLUID: tốc độ và nồng độ natri của dịch",
+        "02:33 Phù não: nhận ra sớm, điều trị không chờ chụp",
+        "03:35 Ra viện: phần điều trị hay bị bỏ quên",
+        "04:19 Lưu đồ DKA tại giường",
+        "05:22 Tốc độ bơm tiêm điện insulin 1 đv/mL",
+        "05:54 Phác đồ Bộ Y tế 2014 cần cập nhật ở đâu",
+        "06:55 Bảy sai lầm thường gặp",
+        "07:37 Tình huống: glucose xuống 12",
+        "08:32 Thông điệp của loạt bài"
+      ]
+    }
+  ]
+}
