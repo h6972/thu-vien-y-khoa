@@ -1,0 +1,101 @@
+{
+  "ten_ngan": "Viêm tụy cấp",
+  "tieu_de": "Viêm tụy cấp trong hồi sức 2026: phân độ, dịch vừa phải theo WATERFALL, kháng sinh, áp lực ổ bụng và can thiệp từng bậc",
+  "chuyen_khoa": "tieu",
+  "nam": 2026,
+  "thu_tu": 28,
+  "an": false,
+  "nguon": "IAP/APA 2025 · ACG 2024 · SFAR 2022 (viêm tụy nặng trong hồi sức) · WSES 2019 · Atlanta sửa đổi 2012 · DBC 2012 · UEG 2026 (giảm đau) · AGA 2020 (hoại tử tụy) · ESGE 2018 · ESPEN · WATERFALL 2022 · PANTER 2010 · TENSION 2018 · POINTER 2021 · APEC 2020 · PONCHO 2015 · PYTHON 2014 · Petrov 2010 · Garg 2019",
+  "tom_tat": "Loạt 4 bài về viêm tụy cấp nhìn từ khoa hồi sức, tổng hợp nhiều hướng dẫn và thử nghiệm; chuyên đề IAP 2025 đi theo riêng một hướng dẫn. Bài đầu bàn về chẩn đoán, thang Marshall, phân độ Atlanta và giới hạn của các thang tiên lượng. Bài hai là 72 giờ đầu: dịch vừa phải theo đích, giảm đau và tiêu chuẩn vào hồi sức. Bài ba nói về kháng sinh, nuôi ruột, thời điểm ERCP và cắt túi mật, tăng áp lực ổ bụng. Bài cuối trình bày can thiệp từng bậc cho hoại tử nhiễm trùng, viêm tụy do tăng triglycerid, các thể đặc biệt và theo dõi sau xuất viện. Một ca bệnh giả định được theo suốt từ phần 1 đến phần 4.",
+  "diem_chinh": [
+    "Suy tạng kéo dài trên 48 giờ quyết định thể nặng; có cả suy tạng và hoại tử nhiễm trùng, tử vong tới 43% (Petrov 2010)",
+    "Lipase không tăng gấp 3 không loại trừ viêm tụy: hơn 32% bệnh nhân không đạt ngưỡng này",
+    "Ringer lactate 1,5 mL/kg/giờ, bolus 10 mL/kg chỉ khi giảm thể tích; truyền tích cực làm quá tải dịch 20,5% so với 6,3% mà không giảm thể nặng (WATERFALL)",
+    "Không kháng sinh dự phòng, không probiotic; ERCP khẩn chỉ khi có viêm đường mật",
+    "Áp lực ổ bụng trên 12 mmHg là tăng áp lực ổ bụng, trên 20 mmHg kèm suy tạng mới là hội chứng khoang; xử trí không mổ trước",
+    "Hoại tử nhiễm trùng: nội khoa trước, chờ khoảng 4 tuần nếu được, can thiệp từng bậc (PANTER: biến chứng nặng hoặc tử vong 40% so với 69%)"
+  ],
+  "playlist": "",
+  "tai_lieu": [],
+  "phan": [
+    {
+      "ten": "Chẩn đoán, phân độ và tiên lượng",
+      "youtube": "",
+      "phut": 12,
+      "tinh_huong": "Nam 58 tuổi, viêm tụy do sỏi, giờ 30: PaO₂ 75 mmHg với oxy 6 lít/phút, creatinin 2,1 mg/dL, huyết áp tâm thu 100 mmHg – phân độ lúc này thế nào?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:59 Đa số nhẹ, nhưng thể nặng tử vong cao",
+        "01:41 Từ tế bào nang tụy đến suy đa tạng",
+        "02:50 Chẩn đoán: 2 trong 3 tiêu chuẩn",
+        "03:53 Tìm nguyên nhân ngay trong đợt nằm viện",
+        "04:54 Thang Marshall cải tiến: ≥ 2 điểm là suy tạng",
+        "05:43 Atlanta 2012 và DBC 2012",
+        "06:32 Suy tạng và nhiễm trùng: hai yếu tố quyết định tử vong",
+        "07:15 BISAP: cộng điểm trong 24 giờ đầu",
+        "08:25 CT viêm tụy xuất tiết và dấu Cullen",
+        "08:59 Bốn loại ổ tụ dịch theo mốc 4 tuần",
+        "09:49 Tình huống: giờ 30 sau khởi đau",
+        "10:53 Ghi nhớ phần 1"
+      ]
+    },
+    {
+      "ten": "72 giờ đầu: dịch, giảm đau, nhập hồi sức",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Nữ 62 tuổi, giờ 10, đã 2 bolus Ringer lactate 10 mL/kg: HA 85/50, ran ẩm hai đáy phổi, áp lực bàng quang 16 mmHg – thêm dịch hay vận mạch?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:38 Từ \"truyền thật nhiều\" đến \"vừa phải theo đích\"",
+        "01:30 WATERFALL 2022: tích cực so với vừa phải",
+        "02:23 Dịch nền: Ringer lactate, ít mà đều",
+        "03:20 Đích dịch và nhịp đánh giá lại",
+        "04:14 WATERFALL không trả lời mọi câu hỏi ở hồi sức",
+        "04:47 Giảm đau: đủ, sớm, đánh giá lại thường xuyên",
+        "05:58 Ai vào hồi sức, hỗ trợ cơ quan ra sao",
+        "07:04 24 giờ đầu trên một trang",
+        "07:44 Tình huống: thêm dịch hay vận mạch?",
+        "08:47 Ghi nhớ phần 2"
+      ]
+    },
+    {
+      "ten": "Kháng sinh, dinh dưỡng, đường mật, áp lực ổ bụng",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Ngày 5: sốt 38,5 °C, CRP 220 mg/L, PCT 0,8 ng/mL, hoại tử trên 50% thân đuôi tụy, chưa có khí – bắt đầu carbapenem ngay?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:32 Kháng sinh dự phòng: từ phổ biến đến bỏ hẳn",
+        "01:17 Khi nào bắt đầu kháng sinh",
+        "02:18 Chọn kháng sinh thấm tụy tốt",
+        "03:14 Nuôi ruột: sớm, nhưng không cần vội trong 24 giờ",
+        "04:03 Cho ăn thế nào",
+        "05:07 APEC và PONCHO",
+        "05:49 Đường mật trong viêm tụy do sỏi",
+        "06:32 Vòng xoắn tăng áp lực ổ bụng",
+        "07:03 Đo áp lực ổ bụng và xử trí không mổ trước",
+        "07:54 Tình huống: sốt ngày thứ 5",
+        "09:00 Ghi nhớ phần 3"
+      ]
+    },
+    {
+      "ten": "Hoại tử nhiễm trùng, thể đặc biệt và sau xuất viện",
+      "youtube": "",
+      "phut": 10,
+      "tinh_huong": "Ngày 24, đã dùng kháng sinh thấm tụy vẫn nhiễm khuẩn huyết, ổ hoại tử có vỏ một phần sát thành sau phúc mạc trái – bước tiếp theo là gì?",
+      "moc": [
+        "00:00 Mở đầu",
+        "00:37 Từ mổ mở sớm đến từng bậc, hoãn, nội soi",
+        "01:09 PANTER, TENSION, POINTER",
+        "02:04 Step-up: nội khoa trước, rồi từng bậc",
+        "03:11 Người làm hồi sức làm gì trong lúc chờ",
+        "03:45 Viêm tụy do tăng triglycerid",
+        "05:04 Các thể đặc biệt khác",
+        "06:00 Đã bỏ: những thứ không nên làm",
+        "06:43 Xuất viện và theo dõi lâu dài",
+        "07:28 Tình huống: ngày 24, vẫn nhiễm khuẩn huyết",
+        "08:40 Ghi nhớ toàn loạt"
+      ]
+    }
+  ]
+}
